@@ -69,7 +69,7 @@ jobs:
         env:
           SF_AUTH_URL: ${{ secrets.SF_AUTH_URL }}
         run: |
-          printf '%s' "$SF_AUTH_URL" | sf org login sfdx-url --sfdx-url-stdin --alias fixtures --set-default
+          printf '%s' "$SF_AUTH_URL" | sf org login sfdx-url --alias fixtures --set-default --sfdx-url-stdin
           sf org display --target-org fixtures --json | jq '.result | {status, expirationDate, apiVersion}'
 
       - name: Install NPSP with CumulusCI
