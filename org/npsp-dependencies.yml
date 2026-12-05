@@ -1,0 +1,18 @@
+# The managed packages NPSP depends on, by the package version installed in the org.
+#
+# The build workflow gives this file to CumulusCI as the local configuration of the NPSP project
+# (`~/.cumulusci/Cumulus/cumulusci.yml`), where it replaces the `project: dependencies` of NPSP's
+# own `cumulusci.yml`. NPSP names its dependencies by repository and CumulusCI resolves each to
+# its latest release through the GitHub API, which refuses requests from GitHub-hosted runners.
+project:
+    dependencies:
+        # Contacts & Organizations (npe01) 3.24 (Beta 1)
+        - version_id: 04t4w0000004AN0AAM
+        # Households (npo02) 3.19
+        - version_id: 04t4w000000gfNKAAY
+        # Recurring Donations (npe03) 3.26
+        - version_id: 04t4w000000gfNFAAY
+        # Relationships (npe4) 3.16
+        - version_id: 04t4w000001A00cAAC
+        # Affiliations (npe5) 3.14
+        - version_id: 04t4w000000tQ1HAAU

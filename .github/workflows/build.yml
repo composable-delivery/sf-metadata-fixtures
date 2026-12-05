@@ -76,9 +76,12 @@ jobs:
         if: github.event_name == 'push' || inputs.deploy
         working-directory: sources/NPSP
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          # The org is a scratch org. CumulusCI cannot learn that from a login by auth URL, and
+          # without it NPSP's flow takes the steps it keeps for a persistent org.
+          CUMULUSCI_ORG_fixtures: '{"scratch": true, "created": true, "username": "fixtures"}'
         run: |
-          cci org import fixtures fixtures
+          mkdir -p "$HOME/.cumulusci/Cumulus"
+          cp "$GITHUB_WORKSPACE/org/npsp-dependencies.yml" "$HOME/.cumulusci/Cumulus/cumulusci.yml"
           cci flow run dev_org --org fixtures
 
       - name: Deploy the sample projects of source-deploy-retrieve
