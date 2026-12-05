@@ -4,8 +4,6 @@ name: Build fixtures
 # retrieves the org at each API version, and opens a pull request with the result.
 
 on:
-  push:
-    branches: [retrieve/scratch-org-66-67-68]
   workflow_dispatch:
     inputs:
       deploy:
@@ -116,10 +114,6 @@ jobs:
           git add --all retrieved org/manifest.xml
           if git diff --cached --quiet; then
             echo "The retrieve matches the repository; nothing to commit."
-            exit 0
-          fi
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
-            git diff --cached --stat | tail -40
             exit 0
           fi
           branch="retrieve/run-$GITHUB_RUN_ID"

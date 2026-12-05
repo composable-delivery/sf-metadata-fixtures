@@ -12,6 +12,7 @@ it is written or edited by hand.
 | `retrieved/<version>/` | The unpackaged retrieve of the org at that API version, in Metadata API format, with the `package.xml` the retrieve returned |
 | `org/scratch-def.json` | The scratch org definition the org was created from |
 | `org/manifest.xml` | The `package.xml` sent as the retrieve request at 68.0; each version sends the manifest generated from the org at that version |
+| `org/npsp-dependencies.yml` | The package versions of NPSP's managed dependencies installed in the org |
 | `org/source-deploy-retrieve-samples.txt` | The sample directories of source-deploy-retrieve deployed to the org |
 | `ATTRIBUTION.md` | Where each part of the metadata comes from, and its licence |
 | `LICENSES/` | Licence texts of the sources |
@@ -41,12 +42,19 @@ A metadata type is counted by the root element of a file, so each settings type 
 
 ## Building
 
-The workflow **Build fixtures** does steps 2 to 4 and opens a pull request with the retrieve. It
-runs when started by hand, against the org whose login is the secret `SF_AUTH_URL` of the GitHub
-environment `scratch`. Its input `deploy` turns steps 2 and 3 off, to retrieve the org as it is.
+The workflow **Build fixtures** runs when started by hand, against the org whose login is the
+secret `SF_AUTH_URL` of the GitHub environment `scratch`. It does step 4 and opens a pull request
+with the retrieve. With its input `deploy` on, it does steps 2 and 3 first.
 
-A scratch org lasts at most 30 days. When it expires, create one from `org/scratch-def.json` and
-store its login in the environment:
+Turn `deploy` on once, for a new org. The sample `nestedFolders` shares a report folder with a
+user of another org: an org accepts it the first time, substituting the deploying user, and
+refuses it afterwards.
+
+NPSP's managed dependencies are installed at the package versions `org/npsp-dependencies.yml`
+names.
+
+A scratch org lasts at most 30 days. When it expires, create one from `org/scratch-def.json`,
+store its login in the environment, and run the workflow with `deploy` on:
 
 ```sh
 sf org create scratch --definition-file org/scratch-def.json --duration-days 30 --no-namespace --alias sf-metadata-fixtures
