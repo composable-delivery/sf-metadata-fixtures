@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <listViews>
+        <fullName>BulkMessageEmployees</fullName>
+        <columns>Name</columns>
+        <columns>FirstName</columns>
+        <columns>LastName</columns>
+        <columns>Location</columns>
+        <filterScope>Everything</filterScope>
+        <label>Bulk_SMS_Employees</label>
+    </listViews>
+</CustomObject>
