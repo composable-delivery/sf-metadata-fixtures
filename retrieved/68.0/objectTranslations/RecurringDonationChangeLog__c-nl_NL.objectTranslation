@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Wijzigingslogboek voor terugkerende donaties</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Wijzigingslogboeken voor terugkerende donaties</value>
+    </caseValues>
+    <fields>
+        <help>Het wijzigingstype (upgrade, downgrade, etc.) die door dit wijzigingsrecord wordt vertegenwoordigd.</help>
+        <label>Wijzigingstype</label>
+        <name>ChangeType__c</name>
+        <picklistValues>
+            <masterLabel>Downgrade</masterLabel>
+            <translation>Downgrade uitvoeren</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Upgrade</masterLabel>
+            <translation>Upgraden</translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <help>De ingangsdatum van de terugkerende donatie, toen deze wijziging plaatsvond.</help>
+        <label>Ingangsdatum</label>
+        <name>EffectiveDate__c</name>
+    </fields>
+    <fields>
+        <help>Het nieuwe bedrag voor de desbetreffende terugkerende donatie.</help>
+        <label>Nieuw bedrag</label>
+        <name>NewAmount__c</name>
+    </fields>
+    <fields>
+        <help>De nieuwe jaarlijkse waarde voor deze terugkerende donatie, op basis van het bedrag en de planning.</help>
+        <label>Nieuwe jaarlijkse waarde</label>
+        <name>NewAnnualValue__c</name>
+    </fields>
+    <fields>
+        <help>De nieuwe campagne voor de desbetreffende terugkerende donatie.</help>
+        <label>Nieuwe campagne</label>
+        <name>NewCampaign__c</name>
+        <relationshipLabel>Wijzigingslogboek voor terugkerende donatie (nieuwe campagne)</relationshipLabel>
+    </fields>
+    <fields>
+        <help>De nieuwe verwachte totale waarde voor deze vaste terugkerende donatie, op basis van het bedrag en de planning.</help>
+        <label>Nieuwe verwachte totale waarde</label>
+        <name>NewExpectedTotalValue__c</name>
+    </fields>
+    <fields>
+        <help>De nieuwe frequentie van termijnen voor deze desbetreffende terugkerende donatie.</help>
+        <label>Nieuwe frequentie van termijnen</label>
+        <name>NewInstallmentFrequency__c</name>
+    </fields>
+    <fields>
+        <help>De nieuwe termijnperiode voor de desbetreffende terugkerende donatie.</help>
+        <label>Nieuwe termijnperiode</label>
+        <name>NewInstallmentPeriod__c</name>
+    </fields>
+    <fields>
+        <help>De nieuwe betalingswijze voor de desbetreffende terugkerende donatie.</help>
+        <label>Nieuwe betalingswijze</label>
+        <name>NewPaymentMethod__c</name>
+    </fields>
+    <fields>
+        <help>Het nieuwe aantal geplande termijnen (donaties) dat u verwacht te ontvangen. Alleen voor terugkerende donaties met een vaste duur.</help>
+        <label>Het aantal geplande termijnen</label>
+        <name>NewPlannedInstallments__c</name>
+    </fields>
+    <fields>
+        <help>Het nieuwe type terugkeer voor de desbetreffende terugkerende donatie.</help>
+        <label>Nieuw type terugkeer</label>
+        <name>NewRecurringType__c</name>
+    </fields>
+    <fields>
+        <help>De nieuwe statusreden voor de desbetreffende terugkerende donatie.</help>
+        <label>Statusreden</label>
+        <name>NewStatusReason__c</name>
+    </fields>
+    <fields>
+        <help>De nieuwe status voor de desbetreffende terugkerende donatie.</help>
+        <label>Nieuwe status</label>
+        <name>NewStatus__c</name>
+    </fields>
+    <fields>
+        <help>Het vorige bedrag voor de desbetreffende terugkerende donatie.</help>
+        <label>Vorig bedrag</label>
+        <name>PreviousAmount__c</name>
+    </fields>
+    <fields>
+        <help>De vorige jaarlijkse waarde voor deze terugkerende donatie, op basis van het bedrag en de planning</help>
+        <label>Vorige jaarlijkse waarde</label>
+        <name>PreviousAnnualValue__c</name>
+    </fields>
+    <fields>
+        <help>De vorige campagne voor de desbetreffende terugkerende donatie.</help>
+        <label>Vorige campagne</label>
+        <name>PreviousCampaign__c</name>
+        <relationshipLabel>Wijzigingslogboek van terugkerende donatie (vorige campagne)</relationshipLabel>
+    </fields>
+    <fields>
+        <help>De vorige verwachte totale waarde voor deze vaste terugkerende donatie, op basis van het bedrag en de planning.</help>
+        <label>Vorige verwachte totale waarde</label>
+        <name>PreviousExpectedTotalValue__c</name>
+    </fields>
+    <fields>
+        <help>De vorige frequentie van termijnen voor de desbetreffende terugkerende donatie.</help>
+        <label>Vorige frequentie van termijnen</label>
+        <name>PreviousInstallmentFrequency__c</name>
+    </fields>
+    <fields>
+        <help>De vorige termijnperiode voor de desbetreffende terugkerende donatie.</help>
+        <label>Vorige termijnperiode</label>
+        <name>PreviousInstallmentPeriod__c</name>
+    </fields>
+    <fields>
+        <help>De vorige betalingswijze voor de desbetreffende terugkerende donatie.</help>
+        <label>Vorige betalingswijze</label>
+        <name>PreviousPaymentMethod__c</name>
+    </fields>
+    <fields>
+        <help>Het vorige aantal termijnen (donaties) die u verwacht te ontvangen. Alleen voor terugkerende donaties met een vaste duur.</help>
+        <label>Vorig aantal geplande termijnen</label>
+        <name>PreviousPlannedInstallments__c</name>
+    </fields>
+    <fields>
+        <help>Het vorige type terugkeer voor de desbetreffende terugkerende donatie.</help>
+        <label>Vorig type terugkeer</label>
+        <name>PreviousRecurringType__c</name>
+    </fields>
+    <fields>
+        <help>De vorige statusreden voor de desbetreffende terugkerende donatie.</help>
+        <label>Vorige statusreden</label>
+        <name>PreviousStatusReason__c</name>
+    </fields>
+    <fields>
+        <help>De vorige status voor de desbetreffende terugkerende donatie.</help>
+        <label>Vorige status</label>
+        <name>PreviousStatus__c</name>
+    </fields>
+    <fields>
+        <help>De terugkerende donatie voor de desbetreffende wijzigingslogboekrecord.</help>
+        <label>Terugkerende donatie</label>
+        <name>RecurringDonation__c</name>
+        <relationshipLabel>Wijzigingslogboek voor terugkerende donatie</relationshipLabel>
+    </fields>
+    <gender>Neuter</gender>
+    <layouts>
+        <layout>Recurring Donation Change Log Layout</layout>
+        <sections>
+            <label>Aangepaste koppelingen</label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Aantal wijzigingslogboeken voor terugkerende donatie</nameFieldLabel>
+</CustomObjectTranslation>

@@ -44,10 +44,4 @@
         <label>Canceled</label>
         <groupingString>Canceled</groupingString>
     </standardValue>
-    <standardValue>
-        <fullName>Checked In</fullName>
-        <default>false</default>
-        <label>Checked In</label>
-        <groupingString>CheckedIn</groupingString>
-    </standardValue>
 </StandardValueSet>

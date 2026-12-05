@@ -130,6 +130,10 @@
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>Private</externalSharingModel>
     <fields>
+        <fullName>Code</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>DataType</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -156,9 +160,11 @@
         <type>Lookup</type>
     </fields>
     <searchLayouts>
+        <customTabListAdditionalFields>Code</customTabListAdditionalFields>
         <customTabListAdditionalFields>Status</customTabListAdditionalFields>
         <customTabListAdditionalFields>DataType</customTabListAdditionalFields>
         <customTabListAdditionalFields>Description</customTabListAdditionalFields>
+        <searchResultsAdditionalFields>Code</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Status</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>DataType</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Description</searchResultsAdditionalFields>

@@ -4,5 +4,5 @@
     <enableDynamicActionsMobileStdObj>false</enableDynamicActionsMobileStdObj>
     <enableMdpEnabled>true</enableMdpEnabled>
     <enableOfflineWebLinks>false</enableOfflineWebLinks>
-    <enableThirdPartyActions>true</enableThirdPartyActions>
+    <enableThirdPartyActions>false</enableThirdPartyActions>
 </ActionsSettings>

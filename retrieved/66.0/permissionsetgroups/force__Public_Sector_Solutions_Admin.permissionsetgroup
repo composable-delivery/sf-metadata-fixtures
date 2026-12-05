@@ -11,7 +11,6 @@
     <permissionSets>force__CarePlansPermissionSetLicense</permissionSets>
     <permissionSets>force__CaseProceedingsPSL</permissionSets>
     <permissionSets>force__CaseReferralPsl</permissionSets>
-    <permissionSets>force__CodeBuilderUserPsl</permissionSets>
     <permissionSets>force__ComplaintsManagementAccess</permissionSets>
     <permissionSets>force__CompliantDataSharingManager</permissionSets>
     <permissionSets>force__CriteriaBasedSearchAndFilterPsl</permissionSets>
@@ -41,6 +40,5 @@
     <permissionSets>force__RunAccountingSubledgerJob</permissionSets>
     <permissionSets>force__ScoringFrameworkAdmin</permissionSets>
     <permissionSets>force__ServiceUserPsl</permissionSets>
-    <permissionSets>force__TrustCardManagerPsl</permissionSets>
     <status>Updated</status>
 </PermissionSetGroup>

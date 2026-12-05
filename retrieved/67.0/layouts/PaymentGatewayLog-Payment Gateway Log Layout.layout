@@ -86,10 +86,6 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
-                <field>RetryDecision</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
                 <field>Request</field>
             </layoutItems>
         </layoutColumns>
@@ -97,10 +93,6 @@
             <layoutItems>
                 <behavior>Edit</behavior>
                 <field>SfRefNumber</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>RetryCategory</field>
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>

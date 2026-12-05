@@ -187,6 +187,10 @@
         <type>Lookup</type>
     </fields>
     <fields>
+        <fullName>MinimumCrewSize</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>Name</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -204,6 +208,19 @@
         <fullName>ProductId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>RecommendedCrewSize</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>ServiceReportTemplateId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>ShouldAutoCreateSvcAppt</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>TimeFrameEndUnit</fullName>
@@ -231,5 +248,5 @@
         <searchResultsAdditionalFields>EstimatedDuration</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>DurationType</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

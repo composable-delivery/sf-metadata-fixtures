@@ -70,7 +70,7 @@
         <customLabel>false</customLabel>
         <detailHeading>true</detailHeading>
         <editHeading>true</editHeading>
-        <label>Additional Information</label>
+        <label>AdditionalInformation</label>
         <layoutColumns>
             <layoutItems>
                 <behavior>Edit</behavior>
@@ -105,7 +105,7 @@
         <customLabel>false</customLabel>
         <detailHeading>true</detailHeading>
         <editHeading>true</editHeading>
-        <label>System Information</label>
+        <label>SystemInformation</label>
         <layoutColumns>
             <layoutItems>
                 <behavior>Readonly</behavior>

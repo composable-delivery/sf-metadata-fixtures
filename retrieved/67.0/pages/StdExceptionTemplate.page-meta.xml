@@ -5,4 +5,9 @@
     <confirmationTokenRequired>false</confirmationTokenRequired>
     <description>Default Lightning Platform template for standard exception pages</description>
     <label>StdExceptionTemplate</label>
+    <packageVersions>
+        <majorNumber>1</majorNumber>
+        <minorNumber>0</minorNumber>
+        <namespace>OIQ</namespace>
+    </packageVersions>
 </ApexPage>

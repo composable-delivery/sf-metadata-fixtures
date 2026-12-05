@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldSets>
+        <label>BDE-vermelding FS</label>
+        <name>BDE_Entry_FS</name>
+    </fieldSets>
+    <fieldSets>
+        <label>BDE-lijst FS</label>
+        <name>BDE_List_FS</name>
+    </fieldSets>
+    <fields>
+        <help>De batch waar deze lead werd gemaakt.</help>
+        <label>Batch</label>
+        <name>Batch__c</name>
+        <relationshipLabel>Leads</relationshipLabel>
+    </fields>
+    <fields>
+        <label>Stad van Bedrijf</label>
+        <name>CompanyCity__c</name>
+    </fields>
+    <fields>
+        <label>Land van Bedrijf</label>
+        <name>CompanyCountry__c</name>
+    </fields>
+    <fields>
+        <label>Postcode van Bedrijf</label>
+        <name>CompanyPostalCode__c</name>
+    </fields>
+    <fields>
+        <label>Staat/Provincie van Bedrijf</label>
+        <name>CompanyState__c</name>
+    </fields>
+    <fields>
+        <label>Straat van Bedrijf</label>
+        <name>CompanyStreet__c</name>
+    </fields>
+    <fields>
+        <label><!-- Preferred Email --></label>
+        <name>npe01__Preferred_Email__c</name>
+        <picklistValues>
+            <masterLabel>Alternate</masterLabel>
+            <translation>Alternatief</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Personal</masterLabel>
+            <translation>Persoonlijk</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Work</masterLabel>
+            <translation>Werk</translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Preferred Phone --></label>
+        <name>npe01__Preferred_Phone__c</name>
+        <picklistValues>
+            <masterLabel>Home</masterLabel>
+            <translation>Thuis</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Mobile</masterLabel>
+            <translation>Mobiel</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Other</masterLabel>
+            <translation>Overig</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Work</masterLabel>
+            <translation>Werk</translation>
+        </picklistValues>
+    </fields>
+</CustomObjectTranslation>

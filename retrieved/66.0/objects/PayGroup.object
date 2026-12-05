@@ -142,9 +142,19 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>NumberOfDaysInPayPeriod</fullName>
+        <inlineHelpText>The number of days in the pay period.</inlineHelpText>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>OwnerId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>PayFrequency</fullName>
+        <inlineHelpText>The pay frequency for which the work is calculated.</inlineHelpText>
+        <trackHistory>false</trackHistory>
     </fields>
     <searchLayouts>
         <customTabListAdditionalFields>Description</customTabListAdditionalFields>

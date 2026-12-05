@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <caseType>Nominative</caseType>
+        <plural>false</plural>
+        <value>Änderungsprotokoll für wiederkehrende Spenden</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Nominative</caseType>
+        <plural>true</plural>
+        <value>Änderungsprotokolle für wiederkehrende Spenden</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Accusative</caseType>
+        <plural>false</plural>
+        <value>Änderungsprotokoll für wiederkehrende Spenden</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Accusative</caseType>
+        <plural>true</plural>
+        <value>Änderungsprotokolle für wiederkehrende Spenden</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Genitive</caseType>
+        <plural>false</plural>
+        <value>Änderungsprotokolls für wiederkehrende Spenden</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Genitive</caseType>
+        <plural>true</plural>
+        <value>Änderungsprotokolle für wiederkehrende Spenden</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Dative</caseType>
+        <plural>false</plural>
+        <value>Änderungsprotokoll für wiederkehrende Spenden</value>
+    </caseValues>
+    <caseValues>
+        <caseType>Dative</caseType>
+        <plural>true</plural>
+        <value>Änderungsprotokollen für wiederkehrende Spenden</value>
+    </caseValues>
+    <fields>
+        <help>Der Typ der Änderung (Upgrade, Downgrade usw.), den dieser Änderungsprotokoll-Datensatz darstellt.</help>
+        <label>Änderungstyp</label>
+        <name>ChangeType__c</name>
+        <picklistValues>
+            <masterLabel>Downgrade</masterLabel>
+            <translation>Downgrade</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Upgrade</masterLabel>
+            <translation>Upgrade</translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <help>Das Datum des Inkrafttretens der wiederkehrenden Spende, an dem diese Änderung erfolgte.</help>
+        <label>Inkrafttreten</label>
+        <name>EffectiveDate__c</name>
+    </fields>
+    <fields>
+        <help>Der neue Betrag für die zugeordnete wiederkehrende Spende.</help>
+        <label>Neuer Betrag</label>
+        <name>NewAmount__c</name>
+    </fields>
+    <fields>
+        <help>Der neue Jahreswert für diese wiederkehrende Spende, basierend auf dem Betrag und dem Zeitplan.</help>
+        <label>Neuer Jahreswert</label>
+        <name>NewAnnualValue__c</name>
+    </fields>
+    <fields>
+        <help>Die neue Kampagne für die zugeordnete wiederkehrende Spende.</help>
+        <label>Neue Kampagne</label>
+        <name>NewCampaign__c</name>
+        <relationshipLabel>Änderungsprotokoll für wiederkehrende Spende (neue Kampagne)</relationshipLabel>
+    </fields>
+    <fields>
+        <help>Der neue erwartete Gesamtwert für diese befristete wiederkehrende Spende, basierend auf dem Betrag und dem Zeitplan.</help>
+        <label>Neuer erwarteter Gesamtwert</label>
+        <name>NewExpectedTotalValue__c</name>
+    </fields>
+    <fields>
+        <help>Die neue Häufigkeit der Ratenzahlungen für die zugeordnete wiederkehrende Spende.</help>
+        <label>Neue Häufigkeit der Ratenzahlung</label>
+        <name>NewInstallmentFrequency__c</name>
+    </fields>
+    <fields>
+        <help>Die neue Ratenlaufzeit für die zugeordnete wiederkehrende Spende.</help>
+        <label>Neue Ratenlaufzeit</label>
+        <name>NewInstallmentPeriod__c</name>
+    </fields>
+    <fields>
+        <help>Die neue Zahlungsmethode für die zugeordnete wiederkehrende Spende.</help>
+        <label>Neue Zahlungsmethode</label>
+        <name>NewPaymentMethod__c</name>
+    </fields>
+    <fields>
+        <help>Die neue Anzahl der Raten (Spenden), mit deren Eingang Sie rechnen. Nur für befristete wiederkehrende Spenden.</help>
+        <label>Neue Anzahl der geplanten Raten</label>
+        <name>NewPlannedInstallments__c</name>
+    </fields>
+    <fields>
+        <help>Der neue Wiederholungstyp für die zugeordnete wiederkehrende Spende.</help>
+        <label>Neuer Wiederholungstyp</label>
+        <name>NewRecurringType__c</name>
+    </fields>
+    <fields>
+        <help>Der Grund für den neuen Status für die zugeordnete wiederkehrende Spende.</help>
+        <label>Grund für neuen Status</label>
+        <name>NewStatusReason__c</name>
+    </fields>
+    <fields>
+        <help>Der neue Status für die zugeordnete wiederkehrende Spende.</help>
+        <label>Neuer Status</label>
+        <name>NewStatus__c</name>
+    </fields>
+    <fields>
+        <help>Der vorherige Betrag für die zugeordnete wiederkehrende Spende.</help>
+        <label>Vorheriger Betrag</label>
+        <name>PreviousAmount__c</name>
+    </fields>
+    <fields>
+        <help>Der vorherige Jahreswert für diese wiederkehrende Spende, basierend auf dem Betrag und dem Zeitplan.</help>
+        <label>Vorheriger Jahreswert</label>
+        <name>PreviousAnnualValue__c</name>
+    </fields>
+    <fields>
+        <help>Die vorherige Kampagne für die zugeordnete wiederkehrende Spende.</help>
+        <label>Vorherige Kampagne</label>
+        <name>PreviousCampaign__c</name>
+        <relationshipLabel>Änderungsprotokoll für wiederkehrende Spende (vorherige Kampagne)</relationshipLabel>
+    </fields>
+    <fields>
+        <help>Der vorherige erwartete Gesamtwert für diese befristete wiederkehrende Spende, basierend auf dem Betrag und dem Zeitplan.</help>
+        <label>Vorheriger erwarteter Gesamtwert</label>
+        <name>PreviousExpectedTotalValue__c</name>
+    </fields>
+    <fields>
+        <help>Die vorherige Häufigkeit der Ratenzahlungen für die zugeordnete wiederkehrende Spende.</help>
+        <label>Vorherige Häufigkeit der Ratenzahlung</label>
+        <name>PreviousInstallmentFrequency__c</name>
+    </fields>
+    <fields>
+        <help>Die vorherige Ratenlaufzeit für die zugeordnete wiederkehrende Spende.</help>
+        <label>Vorherige Ratenlaufzeit</label>
+        <name>PreviousInstallmentPeriod__c</name>
+    </fields>
+    <fields>
+        <help>Die vorherige Zahlungsmethode für die zugeordnete wiederkehrende Spende</help>
+        <label>Vorherige Zahlungsmethode</label>
+        <name>PreviousPaymentMethod__c</name>
+    </fields>
+    <fields>
+        <help>Die vorherige Anzahl der Raten (Spenden), mit deren Eingang Sie rechnen. Nur für befristete wiederkehrende Spenden.</help>
+        <label>Vorherige Anzahl der geplanten Raten</label>
+        <name>PreviousPlannedInstallments__c</name>
+    </fields>
+    <fields>
+        <help>Der vorherige Wiederholungstyp für die zugeordnete wiederkehrende Spende.</help>
+        <label>Vorheriger Wiederholungstyp</label>
+        <name>PreviousRecurringType__c</name>
+    </fields>
+    <fields>
+        <help>Der Grund für den vorherigen Status für die zugeordnete wiederkehrende Spende.</help>
+        <label>Grund für vorherigen Status</label>
+        <name>PreviousStatusReason__c</name>
+    </fields>
+    <fields>
+        <help>Der vorherige Status für die zugeordnete wiederkehrende Spende.</help>
+        <label>Vorheriger Status</label>
+        <name>PreviousStatus__c</name>
+    </fields>
+    <fields>
+        <help>Die diesem Änderungsprotokoll-Datensatz zugeordnete wiederkehrende Spende.</help>
+        <label>Wiederkehrende Spende</label>
+        <name>RecurringDonation__c</name>
+        <relationshipLabel>Änderungsprotokoll für wiederkehrende Spende</relationshipLabel>
+    </fields>
+    <gender>Neuter</gender>
+    <layouts>
+        <layout>Recurring Donation Change Log Layout</layout>
+        <sections>
+            <label>Benutzerdefinierte Links</label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Nummer im Änderungsprotokoll für wiederkehrende Spenden</nameFieldLabel>
+</CustomObjectTranslation>

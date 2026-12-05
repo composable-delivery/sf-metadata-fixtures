@@ -2,9 +2,9 @@
 <StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
     <sorted>false</sorted>
     <standardValue>
-        <fullName>Business User</fullName>
+        <fullName>Influencer</fullName>
         <default>false</default>
-        <label>Business User</label>
+        <label>Influencer</label>
     </standardValue>
     <standardValue>
         <fullName>Decision Maker</fullName>
@@ -12,34 +12,39 @@
         <label>Decision Maker</label>
     </standardValue>
     <standardValue>
-        <fullName>Economic Buyer</fullName>
+        <fullName>Donor</fullName>
         <default>false</default>
-        <label>Economic Buyer</label>
+        <label>Donor</label>
     </standardValue>
     <standardValue>
-        <fullName>Economic Decision Maker</fullName>
+        <fullName>Soft Credit</fullName>
         <default>false</default>
-        <label>Economic Decision Maker</label>
+        <label>Soft Credit</label>
     </standardValue>
     <standardValue>
-        <fullName>Evaluator</fullName>
+        <fullName>Household Member</fullName>
         <default>false</default>
-        <label>Evaluator</label>
+        <label>Household Member</label>
     </standardValue>
     <standardValue>
-        <fullName>Executive Sponsor</fullName>
+        <fullName>Matched Donor</fullName>
         <default>false</default>
-        <label>Executive Sponsor</label>
+        <label>Matched Donor</label>
     </standardValue>
     <standardValue>
-        <fullName>Influencer</fullName>
+        <fullName>Honoree Contact</fullName>
         <default>false</default>
-        <label>Influencer</label>
+        <label>Honoree Contact</label>
     </standardValue>
     <standardValue>
-        <fullName>Technical Buyer</fullName>
+        <fullName>Notification Contact</fullName>
         <default>false</default>
-        <label>Technical Buyer</label>
+        <label>Notification Contact</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Solicitor</fullName>
+        <default>false</default>
+        <label>Solicitor</label>
     </standardValue>
     <standardValue>
         <fullName>Other</fullName>

@@ -32,11 +32,7 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Required</behavior>
-                <field>DeliverToFullName</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>DeliverToCompanyName</field>
+                <field>DeliverToName</field>
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>

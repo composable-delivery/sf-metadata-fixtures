@@ -8,5 +8,6 @@
     <label>Online Sales</label>
     <navType>Standard</navType>
     <tabs>standard-OnlineSalesHome</tabs>
+    <tabs>standard-SfdcPartnerSbscrOffer</tabs>
     <uiType>Lightning</uiType>
 </CustomApplication>

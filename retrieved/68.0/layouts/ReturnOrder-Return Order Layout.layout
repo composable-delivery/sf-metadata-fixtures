@@ -23,10 +23,6 @@
                 <behavior>Edit</behavior>
                 <field>ProductRequestId</field>
             </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>ProcessType</field>
-            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
@@ -83,41 +79,6 @@
         <customLabel>false</customLabel>
         <detailHeading>true</detailHeading>
         <editHeading>true</editHeading>
-        <label>Fee Amounts</label>
-        <layoutColumns>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>TotalFeeAdjustAmount</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>TotalFeeAdjustTaxAmount</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>TotalFeeAmtWithTax</field>
-            </layoutItems>
-        </layoutColumns>
-        <layoutColumns>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>TotalFeeAdjustAmtWithTax</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>TotalFeeAmount</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>TotalFeeTaxAmount</field>
-            </layoutItems>
-        </layoutColumns>
-        <style>TwoColumnsLeftToRight</style>
-    </layoutSections>
-    <layoutSections>
-        <customLabel>false</customLabel>
-        <detailHeading>true</detailHeading>
-        <editHeading>true</editHeading>
         <label>Description</label>
         <layoutColumns>
             <layoutItems>
@@ -126,15 +87,6 @@
             </layoutItems>
         </layoutColumns>
         <style>OneColumn</style>
-    </layoutSections>
-    <layoutSections>
-        <customLabel>false</customLabel>
-        <detailHeading>true</detailHeading>
-        <editHeading>true</editHeading>
-        <label>SLA Information</label>
-        <layoutColumns/>
-        <layoutColumns/>
-        <style>TwoColumnsLeftToRight</style>
     </layoutSections>
     <layoutSections>
         <customLabel>false</customLabel>
@@ -197,9 +149,6 @@
         <relatedList>RelatedFileList</relatedList>
     </relatedLists>
     <relatedLists>
-        <relatedList>RelatedNoteList</relatedList>
-    </relatedLists>
-    <relatedLists>
         <fields>Name</fields>
         <fields>Product2</fields>
         <fields>SourceProductItem</fields>
@@ -211,22 +160,19 @@
     </relatedLists>
     <relatedLists>
         <fields>Name</fields>
-        <fields>Status</fields>
-        <fields>Category</fields>
+        <fields>Subject</fields>
+        <fields>Account</fields>
         <fields>Priority</fields>
-        <fields>Severity</fields>
-        <fields>CreatedDate</fields>
-        <relatedList>ProcessExceptions</relatedList>
+        <fields>Status</fields>
+        <relatedList>WorkOrders</relatedList>
     </relatedLists>
     <relatedLists>
         <fields>Name</fields>
-        <fields>TrackingNumber</fields>
-        <fields>TrackingUrl</fields>
-        <fields>Provider</fields>
+        <fields>WorkOrder</fields>
+        <fields>Subject</fields>
+        <fields>Priority</fields>
         <fields>Status</fields>
-        <fields>ExpectedDeliveryDate</fields>
-        <fields>TotalItemsQuantity</fields>
-        <relatedList>Shipment</relatedList>
+        <relatedList>WorkOrderLineItems</relatedList>
     </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>
     <showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>

@@ -183,6 +183,16 @@
         <type>Lookup</type>
     </fields>
     <fields>
+        <fullName>ProductServiceCampaignId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>ProductServiceCampaignItemId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>QuantityExpected</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -284,6 +294,8 @@
         <customTabListAdditionalFields>Asset</customTabListAdditionalFields>
         <customTabListAdditionalFields>OrderItemSummary</customTabListAdditionalFields>
         <customTabListAdditionalFields>ChangeOrderItem</customTabListAdditionalFields>
+        <customTabListAdditionalFields>ProductServiceCampaign</customTabListAdditionalFields>
+        <customTabListAdditionalFields>ProductServiceCampaignItem</customTabListAdditionalFields>
         <lookupDialogsAdditionalFields>LastModifiedDate</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>LastModifiedBy</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>ReturnOrder</lookupDialogsAdditionalFields>
@@ -296,6 +308,8 @@
         <lookupDialogsAdditionalFields>Asset</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>OrderItemSummary</lookupDialogsAdditionalFields>
         <lookupDialogsAdditionalFields>ChangeOrderItem</lookupDialogsAdditionalFields>
+        <lookupDialogsAdditionalFields>ProductServiceCampaign</lookupDialogsAdditionalFields>
+        <lookupDialogsAdditionalFields>ProductServiceCampaignItem</lookupDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>LastModifiedDate</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>LastModifiedBy</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>ReturnOrder</lookupPhoneDialogsAdditionalFields>
@@ -308,6 +322,8 @@
         <lookupPhoneDialogsAdditionalFields>Asset</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>OrderItemSummary</lookupPhoneDialogsAdditionalFields>
         <lookupPhoneDialogsAdditionalFields>ChangeOrderItem</lookupPhoneDialogsAdditionalFields>
+        <lookupPhoneDialogsAdditionalFields>ProductServiceCampaign</lookupPhoneDialogsAdditionalFields>
+        <lookupPhoneDialogsAdditionalFields>ProductServiceCampaignItem</lookupPhoneDialogsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedDate</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedBy</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>ReturnOrder</searchResultsAdditionalFields>
@@ -320,6 +336,8 @@
         <searchResultsAdditionalFields>Asset</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>OrderItemSummary</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>ChangeOrderItem</searchResultsAdditionalFields>
+        <searchResultsAdditionalFields>ProductServiceCampaign</searchResultsAdditionalFields>
+        <searchResultsAdditionalFields>ProductServiceCampaignItem</searchResultsAdditionalFields>
     </searchLayouts>
     <sharingModel>ControlledByParent</sharingModel>
 </CustomObject>

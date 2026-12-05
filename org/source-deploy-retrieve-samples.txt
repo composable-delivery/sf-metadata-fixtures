@@ -1,0 +1,9 @@
+customLabels-simple/originalMdapi
+customObjects-and-children/originalMdapi
+customObjects-and-children/originalMdapi2
+forceignore/originalMdapi
+nestedFolders/originalMdapi
+preset-decomposeLabels/originalMdapi
+preset-decomposedESR/originalMdapi
+staticResource/originalMdapi
+xmlComments/originalMdapi

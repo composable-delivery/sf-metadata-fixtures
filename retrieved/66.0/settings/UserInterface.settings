@@ -7,7 +7,7 @@
     <enableCollapsibleSections>true</enableCollapsibleSections>
     <enableCollapsibleSideBar>false</enableCollapsibleSideBar>
     <enableCustomObjectTruncate>false</enableCustomObjectTruncate>
-    <enableCustomeSideBarOnAllPages>true</enableCustomeSideBarOnAllPages>
+    <enableCustomeSideBarOnAllPages>false</enableCustomeSideBarOnAllPages>
     <enableDeleteFieldHistory>false</enableDeleteFieldHistory>
     <enableEinsteinCopilotSetupCompleted>false</enableEinsteinCopilotSetupCompleted>
     <enableExternalObjectAsyncRelatedLists>true</enableExternalObjectAsyncRelatedLists>

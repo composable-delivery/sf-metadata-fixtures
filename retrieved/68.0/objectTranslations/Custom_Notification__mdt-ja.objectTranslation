@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>カスタム通知</value>
+    </caseValues>
+    <fields>
+        <label>オーディエンスの実装</label>
+        <name>Audience_Implementation__c</name>
+    </fields>
+    <fields>
+        <label>IsActive</label>
+        <name>IsActive__c</name>
+    </fields>
+    <fields>
+        <label>通知チャネル</label>
+        <name>Notification_Channel__c</name>
+    </fields>
+    <fields>
+        <label>通知コンテンツの実装</label>
+        <name>Notification_Content_Implementation__c</name>
+    </fields>
+    <fields>
+        <label>リダイレクト URL</label>
+        <name>Redirect_URL__c</name>
+    </fields>
+</CustomObjectTranslation>

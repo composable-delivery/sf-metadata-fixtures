@@ -222,15 +222,6 @@
         <fields>Description</fields>
         <relatedList>OrderItemAdjustmentLineSummaries</relatedList>
     </relatedLists>
-    <relatedLists>
-        <fields>Shipment</fields>
-        <fields>Name</fields>
-        <fields>TrackingNumber</fields>
-        <fields>TrackingUrl</fields>
-        <fields>ExpectedDeliveryDate</fields>
-        <fields>Quantity</fields>
-        <relatedList>ShipmentItems</relatedList>
-    </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>
     <showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>
     <showSubmitAndAttachButton>false</showSubmitAndAttachButton>

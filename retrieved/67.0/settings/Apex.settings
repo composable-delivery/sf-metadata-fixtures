@@ -7,12 +7,12 @@
     <enableApexPropertyGetterPref>false</enableApexPropertyGetterPref>
     <enableAsyncApexElasticExecutions>false</enableAsyncApexElasticExecutions>
     <enableAuraApexCtrlAuthUserAccessCheckPref>false</enableAuraApexCtrlAuthUserAccessCheckPref>
-    <enableAuraApexCtrlGuestUserAccessCheckPref>false</enableAuraApexCtrlGuestUserAccessCheckPref>
+    <enableAuraApexCtrlGuestUserAccessCheckPref>true</enableAuraApexCtrlGuestUserAccessCheckPref>
     <enableBlockPackagedApexExecAnon>false</enableBlockPackagedApexExecAnon>
     <enableCompileOnDeploy>false</enableCompileOnDeploy>
     <enableDebugLogsDuringDeployment>false</enableDebugLogsDuringDeployment>
-    <enableDisableParallelApexTesting>false</enableDisableParallelApexTesting>
-    <enableGaplessTestAutoNum>false</enableGaplessTestAutoNum>
+    <enableDisableParallelApexTesting>true</enableDisableParallelApexTesting>
+    <enableGaplessTestAutoNum>true</enableGaplessTestAutoNum>
     <enableMngdCtrlActionAccessPref>false</enableMngdCtrlActionAccessPref>
     <enableNonCertifiedApexMdCrud>false</enableNonCertifiedApexMdCrud>
     <enableRestrictCommunityExecAnon>false</enableRestrictCommunityExecAnon>

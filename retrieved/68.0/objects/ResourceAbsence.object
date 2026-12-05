@@ -130,6 +130,11 @@
     <enableFeeds>false</enableFeeds>
     <externalSharingModel>ControlledByParent</externalSharingModel>
     <fields>
+        <fullName>AbsenceCategory</fullName>
+        <inlineHelpText> Extends the possible options for the user to select the type of the resource absence, for In-office and In-field. This value should add the notion of movable / unmovable to the user and how the engine will treat it from scheduling perspective.</inlineHelpText>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>Address</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -143,6 +148,11 @@
     </fields>
     <fields>
         <fullName>End</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>IsAbsenceTravelFromHomeBase</fullName>
+        <inlineHelpText>Determines whether the resource&apos;s travel to their absence starts from their home base. The default is false.</inlineHelpText>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>

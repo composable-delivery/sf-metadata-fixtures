@@ -239,5 +239,5 @@
         <searchResultsAdditionalFields>Vehicle</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>PayPeriod</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

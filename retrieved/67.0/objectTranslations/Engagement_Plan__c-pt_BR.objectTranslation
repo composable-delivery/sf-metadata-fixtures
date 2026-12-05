@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Plano de engajamento</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Planos de engajamento</value>
+    </caseValues>
+    <fields>
+        <label>Conta</label>
+        <name>Account__c</name>
+        <relationshipLabel>Planos de interação</relationshipLabel>
+    </fields>
+    <fields>
+        <label>Campanha</label>
+        <name>Campaign__c</name>
+        <relationshipLabel>Planos de interação</relationshipLabel>
+    </fields>
+    <fields>
+        <label>Caso</label>
+        <name>Case__c</name>
+        <relationshipLabel>Planos de interação</relationshipLabel>
+    </fields>
+    <fields>
+        <label>Tarefas concluídas</label>
+        <name>Completed_Tasks__c</name>
+    </fields>
+    <fields>
+        <label>Contato</label>
+        <name>Contact__c</name>
+        <relationshipLabel>Planos de interação</relationshipLabel>
+    </fields>
+    <fields>
+        <label>Modelo de plano de interação</label>
+        <name>Engagement_Plan_Template__c</name>
+        <relationshipLabel>Planos de interação</relationshipLabel>
+    </fields>
+    <fields>
+        <label>Oportunidade</label>
+        <name>Opportunity__c</name>
+        <relationshipLabel>Planos de interação</relationshipLabel>
+    </fields>
+    <fields>
+        <label>Doação recorrente</label>
+        <name>Recurring_Donation__c</name>
+        <relationshipLabel>Planos de interação</relationshipLabel>
+    </fields>
+    <fields>
+        <label>Status</label>
+        <name>Status__c</name>
+    </fields>
+    <fields>
+        <label>Total de tarefas do PI</label>
+        <name>Total_EP_Tasks__c</name>
+    </fields>
+    <fields>
+        <label>Total de tarefas</label>
+        <name>Total_Tasks__c</name>
+    </fields>
+    <gender>Masculine</gender>
+    <layouts>
+        <layout>Engagement Plan Layout</layout>
+        <sections>
+            <label>Links personalizados</label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Número do plano de interação</nameFieldLabel>
+</CustomObjectTranslation>

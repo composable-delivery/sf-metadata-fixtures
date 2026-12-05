@@ -4,10 +4,6 @@
     <namedCredential>ntest</namedCredential>
     <operations>
         <active>true</active>
-        <name>getuserdetails</name>
-    </operations>
-    <operations>
-        <active>true</active>
         <name>getaccountsummarywithopportunities</name>
     </operations>
     <operations>
@@ -17,6 +13,10 @@
     <operations>
         <active>true</active>
         <name>getactivecases</name>
+    </operations>
+    <operations>
+        <active>true</active>
+        <name>getuserdetails</name>
     </operations>
     <operations>
         <active>true</active>

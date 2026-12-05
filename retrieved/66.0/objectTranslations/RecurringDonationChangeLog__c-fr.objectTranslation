@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Journal des modifications apportées aux dons récurrents</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Journaux des modifications apportées aux dons récurrents</value>
+    </caseValues>
+    <fields>
+        <help>Type de modification (mise à niveau, restauration d’une version antérieure, etc.) que cet enregistrement de journal des modifications représente.</help>
+        <label>Type de modification</label>
+        <name>ChangeType__c</name>
+        <picklistValues>
+            <masterLabel>Downgrade</masterLabel>
+            <translation>Restaurer une version antérieure</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Upgrade</masterLabel>
+            <translation>Mettre à niveau</translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <help>Date de début du don récurrent lorsque cette modification a été apportée.</help>
+        <label>Date de début</label>
+        <name>EffectiveDate__c</name>
+    </fields>
+    <fields>
+        <help>Nouveau montant du don récurrent associé.</help>
+        <label>Nouveau montant</label>
+        <name>NewAmount__c</name>
+    </fields>
+    <fields>
+        <help>Nouvelle valeur annuelle de ce don récurrent, reposant sur le montant et le calendrier.</help>
+        <label>Nouvelle valeur annuelle</label>
+        <name>NewAnnualValue__c</name>
+    </fields>
+    <fields>
+        <help>Nouvelle campagne du don récurrent associé.</help>
+        <label>Nouvelle campagne</label>
+        <name>NewCampaign__c</name>
+        <relationshipLabel>Journal des modifications apportées aux dons récurrents (nouvelle campagne)</relationshipLabel>
+    </fields>
+    <fields>
+        <help>Nouvelle valeur totale attendue de ce don récurrent avec date de fin, reposant sur le montant et le calendrier.</help>
+        <label>Nouvelle valeur totale attendue</label>
+        <name>NewExpectedTotalValue__c</name>
+    </fields>
+    <fields>
+        <help>Nouvelle fréquence de versement du don récurrent associé.</help>
+        <label>Nouvelle fréquence de versement</label>
+        <name>NewInstallmentFrequency__c</name>
+    </fields>
+    <fields>
+        <help>Nouvelle période de versement du don récurrent associé.</help>
+        <label>Nouvelle période de versement</label>
+        <name>NewInstallmentPeriod__c</name>
+    </fields>
+    <fields>
+        <help>Nouveau mode de paiement du don récurrent associé.</help>
+        <label>Nouveau mode de paiement</label>
+        <name>NewPaymentMethod__c</name>
+    </fields>
+    <fields>
+        <help>Nouveau nombre de versements (dons) que vous prévoyez de recevoir. Uniquement utilisé avec des dons récurrents avec date de fin.</help>
+        <label>Nouveau nombre de versements prévus</label>
+        <name>NewPlannedInstallments__c</name>
+    </fields>
+    <fields>
+        <help>Nouveau type de récurrence du don récurrent associé.</help>
+        <label>Nouveau type de récurrence</label>
+        <name>NewRecurringType__c</name>
+    </fields>
+    <fields>
+        <help>Nouveau motif du statut du don récurrent associé.</help>
+        <label>Nouveau motif du statut</label>
+        <name>NewStatusReason__c</name>
+    </fields>
+    <fields>
+        <help>Nouveau statut du don récurrent associé.</help>
+        <label>Nouveau statut</label>
+        <name>NewStatus__c</name>
+    </fields>
+    <fields>
+        <help>Montant précédent du don récurrent associé.</help>
+        <label>Montant précédent</label>
+        <name>PreviousAmount__c</name>
+    </fields>
+    <fields>
+        <help>Précédente valeur annuelle de ce don récurrent, reposant sur le montant et le calendrier.</help>
+        <label>Valeur annuelle précédente</label>
+        <name>PreviousAnnualValue__c</name>
+    </fields>
+    <fields>
+        <help>Campagne précédente du don récurrent associé.</help>
+        <label>Campagne précédente</label>
+        <name>PreviousCampaign__c</name>
+        <relationshipLabel>Journal des modifications apportées aux dons récurrents (campagne précédente)</relationshipLabel>
+    </fields>
+    <fields>
+        <help>Précédente valeur totale attendue de ce don récurrent avec date de fin, reposant sur le montant et le calendrier.</help>
+        <label>Valeur totale attendue précédente</label>
+        <name>PreviousExpectedTotalValue__c</name>
+    </fields>
+    <fields>
+        <help>Fréquence de versement précédente du don récurrent associé.</help>
+        <label>Fréquence de versement précédente</label>
+        <name>PreviousInstallmentFrequency__c</name>
+    </fields>
+    <fields>
+        <help>Période de versement précédente du don récurrent associé.</help>
+        <label>Période de versement précédente</label>
+        <name>PreviousInstallmentPeriod__c</name>
+    </fields>
+    <fields>
+        <help>Mode de paiement précédent du don récurrent associé.</help>
+        <label>Mode de paiement précédent</label>
+        <name>PreviousPaymentMethod__c</name>
+    </fields>
+    <fields>
+        <help>Nombre de versements (dons) précédent que vous prévoyiez de recevoir. Uniquement utilisé avec des dons récurrents avec date de fin.</help>
+        <label>Nombre de versements prévus précédent</label>
+        <name>PreviousPlannedInstallments__c</name>
+    </fields>
+    <fields>
+        <help>Type de récurrence précédent du don récurrent associé.</help>
+        <label>Type de récurrence précédent</label>
+        <name>PreviousRecurringType__c</name>
+    </fields>
+    <fields>
+        <help>Motif du statut précédent du don récurrent associé.</help>
+        <label>Motif du statut précédent</label>
+        <name>PreviousStatusReason__c</name>
+    </fields>
+    <fields>
+        <help>Statut précédent du don récurrent associé.</help>
+        <label>Statut précédent</label>
+        <name>PreviousStatus__c</name>
+    </fields>
+    <fields>
+        <help>Don récurrent associé à cet enregistrement de journal des modifications.</help>
+        <label>Don récurrent</label>
+        <name>RecurringDonation__c</name>
+        <relationshipLabel>Journal des modifications apportées aux dons récurrents</relationshipLabel>
+    </fields>
+    <gender>Masculine</gender>
+    <layouts>
+        <layout>Recurring Donation Change Log Layout</layout>
+        <sections>
+            <label>Liens personnalisés</label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Nombre de journaux des modifications apportées aux dons récurrents</nameFieldLabel>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

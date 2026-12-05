@@ -3,7 +3,7 @@
     <deferGroupMembership>false</deferGroupMembership>
     <deferSharingRules>false</deferSharingRules>
     <enableAccountRoleOptimization>true</enableAccountRoleOptimization>
-    <enableAssetSharing>false</enableAssetSharing>
+    <enableAssetSharing>true</enableAssetSharing>
     <enableCommunityUserVisibility>false</enableCommunityUserVisibility>
     <enableExternalSharingModel>true</enableExternalSharingModel>
     <enableManagerGroups>false</enableManagerGroups>

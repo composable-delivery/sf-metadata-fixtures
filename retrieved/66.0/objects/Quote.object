@@ -307,6 +307,11 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>RelatedWorkId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>ShippingAddress</fullName>
         <trackHistory>false</trackHistory>
     </fields>

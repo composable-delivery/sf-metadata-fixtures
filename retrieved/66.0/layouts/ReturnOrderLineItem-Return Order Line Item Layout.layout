@@ -24,12 +24,12 @@
                 <field>AssetId</field>
             </layoutItems>
             <layoutItems>
-                <behavior>Edit</behavior>
-                <field>ProcessingPlan</field>
-            </layoutItems>
-            <layoutItems>
                 <behavior>Required</behavior>
                 <field>QuantityReturned</field>
+            </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>QuantityUnitOfMeasure</field>
             </layoutItems>
         </layoutColumns>
         <layoutColumns>
@@ -47,15 +47,11 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
-                <field>ReasonForChangeText</field>
+                <field>ProcessingPlan</field>
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
                 <field>RepaymentMethod</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>QuantityUnitOfMeasure</field>
             </layoutItems>
         </layoutColumns>
         <style>TwoColumnsLeftToRight</style>
@@ -146,9 +142,6 @@
         <relatedList>RelatedFileList</relatedList>
     </relatedLists>
     <relatedLists>
-        <relatedList>RelatedNoteList</relatedList>
-    </relatedLists>
-    <relatedLists>
         <fields>Name</fields>
         <fields>Product2</fields>
         <fields>SourceProductItem</fields>
@@ -160,29 +153,19 @@
     </relatedLists>
     <relatedLists>
         <fields>Name</fields>
-        <fields>Type</fields>
-        <fields>Amount</fields>
-        <fields>Rate</fields>
-        <fields>TaxEffectiveDate</fields>
-        <fields>Description</fields>
-        <relatedList>ReturnOrderItemTaxes</relatedList>
+        <fields>Subject</fields>
+        <fields>Account</fields>
+        <fields>Priority</fields>
+        <fields>Status</fields>
+        <relatedList>WorkOrders</relatedList>
     </relatedLists>
     <relatedLists>
         <fields>Name</fields>
-        <fields>Amount</fields>
-        <fields>TotalTaxAmount</fields>
-        <fields>TotalAmtWithTax</fields>
-        <fields>Description</fields>
-        <relatedList>ReturnOrderItemAdjustments</relatedList>
-    </relatedLists>
-    <relatedLists>
-        <fields>Shipment</fields>
-        <fields>Name</fields>
-        <fields>TrackingNumber</fields>
-        <fields>TrackingUrl</fields>
-        <fields>ExpectedDeliveryDate</fields>
-        <fields>Quantity</fields>
-        <relatedList>ShipmentItems</relatedList>
+        <fields>WorkOrder</fields>
+        <fields>Subject</fields>
+        <fields>Priority</fields>
+        <fields>Status</fields>
+        <relatedList>WorkOrderLineItems</relatedList>
     </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>
     <showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>

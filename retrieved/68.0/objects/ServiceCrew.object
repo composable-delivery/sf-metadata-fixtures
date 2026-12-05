@@ -148,5 +148,5 @@
         <lookupPhoneDialogsAdditionalFields>CrewSize</lookupPhoneDialogsAdditionalFields>
         <searchResultsAdditionalFields>CrewSize</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

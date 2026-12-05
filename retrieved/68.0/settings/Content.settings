@@ -3,8 +3,8 @@
     <enableCMSC2CConnections>true</enableCMSC2CConnections>
     <enableCMSSfRoleHierarchyPref>true</enableCMSSfRoleHierarchyPref>
     <enableChatterFileLink>true</enableChatterFileLink>
-    <enableContent>false</enableContent>
-    <enableContentAutoAssign>false</enableContentAutoAssign>
+    <enableContent>true</enableContent>
+    <enableContentAutoAssign>true</enableContentAutoAssign>
     <enableContentDistForPortalUsers>false</enableContentDistForPortalUsers>
     <enableContentDistPwOptionsBit1>true</enableContentDistPwOptionsBit1>
     <enableContentDistPwOptionsBit2>true</enableContentDistPwOptionsBit2>

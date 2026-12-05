@@ -9,4 +9,5 @@
     <enableDDCSocialKeyEnabled>false</enableDDCSocialKeyEnabled>
     <enableDataDotComCleanEnabled>true</enableDataDotComCleanEnabled>
     <enableDataDotComOptOutsEnabled>false</enableDataDotComOptOutsEnabled>
+    <enableDatacloudAPIEnabled>true</enableDatacloudAPIEnabled>
 </DataDotComSettings>

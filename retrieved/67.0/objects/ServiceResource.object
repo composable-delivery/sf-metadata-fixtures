@@ -134,7 +134,23 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>IsCapacityBased</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>IsOptimizationCapable</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>IsPrimary</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>LastKnownLocation</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
+        <fullName>LastKnownLocationDate</fullName>
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
@@ -171,6 +187,11 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>SchedulingConstraintId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>ServiceCrewId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
@@ -197,5 +218,5 @@
         <searchResultsAdditionalFields>LastModifiedBy</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedDate</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

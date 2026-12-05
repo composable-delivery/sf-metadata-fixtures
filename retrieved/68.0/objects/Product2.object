@@ -203,6 +203,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>IsSerialized</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>IsShippingChargeNotApplicable</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -232,6 +236,11 @@
         <type>Picklist</type>
     </fields>
     <fields>
+        <fullName>SellerId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>ShippingWeight</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -239,6 +248,11 @@
         <fullName>ShippingWeightUnitOfMeasure</fullName>
         <trackHistory>false</trackHistory>
         <type>Picklist</type>
+    </fields>
+    <fields>
+        <fullName>SourceProductId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
     </fields>
     <fields>
         <fullName>SpecificationType</fullName>
@@ -255,6 +269,10 @@
         <fullName>TaxPolicyId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>TransferRecordMode</fullName>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>Type</fullName>

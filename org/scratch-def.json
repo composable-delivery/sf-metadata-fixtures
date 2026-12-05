@@ -1,6 +1,35 @@
 {
- "orgName": "types describe",
- "edition": "Enterprise",
+ "orgName": "sf-metadata-fixtures",
+ "edition": "Developer",
+ "settings": {
+  "userManagementSettings": {
+   "enableNewProfileUI": true
+  },
+  "securitySettings": {
+   "enableAdminLoginAsAnyUser": true,
+   "sessionSettings": {
+    "forceRelogin": false
+   }
+  },
+  "chatterSettings": {
+   "enableChatter": true
+  },
+  "apexSettings": {
+   "enableDisableParallelApexTesting": true
+  },
+  "enhancedNotesSettings": {
+   "enableEnhancedNotes": true
+  },
+  "lightningExperienceSettings": {
+   "enableS1DesktopEnabled": true
+  },
+  "languageSettings": {
+   "enableTranslationWorkbench": true
+  },
+  "mobileSettings": {
+   "enableS1EncryptedStoragePref2": false
+  }
+ },
  "features": [
   "ACCESSPROPAGATION",
   "ACCOUNTINGSUBLEDGERGROWTHEDITION",
@@ -8,8 +37,6 @@
   "ADMISSIONSCONNECTUSER",
   "ADVANCEDDECISIONTABLE",
   "AGENTFORCEFORHEALTHCLOUDADDON",
-  "AGENTFORCEFORPARTNERS",
-  "AGENTFORCEFORPARTNERSONWHATSAPP",
   "AIREPLYRECOMMENDATIONS",
   "ASSESSMENTS",
   "ASSETCONNECTEDSERVICES",
@@ -102,7 +129,6 @@
   "REBATEANDACCRUALMGMTADVNCD",
   "REFERRALMARKETING",
   "REVSUBSCRIPTIONMANAGEMENT",
-  "SALESACCOUNTMANAGEMENT",
   "SALESFORCEPRICING",
   "SERVICEEINSTEINGPTGROUNDING",
   "SERVICEWORKFORCEMANAGEMENT",

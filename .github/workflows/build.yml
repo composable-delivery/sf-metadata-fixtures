@@ -1,0 +1,124 @@
+name: Build fixtures
+
+# Deploys the sources named in ATTRIBUTION.md to the scratch org of the `scratch` environment,
+# retrieves the org at each API version, and opens a pull request with the result.
+
+on:
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Deploy the sources before retrieving
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: scratch-org
+  cancel-in-progress: false
+
+env:
+  SF_CLI_VERSION: 2.159.7
+  CUMULUSCI_VERSION: 4.10.1
+  # The commits ATTRIBUTION.md names.
+  NPSP_COMMIT: f5072b44781e7f31cb396c6919cfa7d0ead0ec6a
+  SOURCE_DEPLOY_RETRIEVE_COMMIT: cd42d0ec964fa898c093f153e02c436e2deb6efa
+  SF_DISABLE_TELEMETRY: "true"
+  SF_AUTOUPDATE_DISABLE: "true"
+
+jobs:
+  build:
+    name: Deploy and retrieve
+    runs-on: ubuntu-latest
+    environment: scratch
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/checkout@v5
+        if: inputs.deploy
+        with:
+          repository: SalesforceFoundation/NPSP
+          ref: ${{ env.NPSP_COMMIT }}
+          path: sources/NPSP
+
+      - uses: actions/checkout@v5
+        if: inputs.deploy
+        with:
+          repository: forcedotcom/source-deploy-retrieve
+          ref: ${{ env.SOURCE_DEPLOY_RETRIEVE_COMMIT }}
+          path: sources/source-deploy-retrieve
+          sparse-checkout: test/snapshot/sampleProjects
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - uses: astral-sh/setup-uv@v7
+
+      - name: Install the Salesforce CLI and CumulusCI
+        run: |
+          npm install --global "@salesforce/cli@$SF_CLI_VERSION"
+          uv tool install "cumulusci==$CUMULUSCI_VERSION"
+
+      - name: Log in to the scratch org
+        env:
+          SF_AUTH_URL: ${{ secrets.SF_AUTH_URL }}
+        run: |
+          printf '%s' "$SF_AUTH_URL" | sf org login sfdx-url --sfdx-url-stdin --alias fixtures --set-default
+          sf org display --target-org fixtures --json | jq '.result | {status, expirationDate, apiVersion}'
+
+      - name: Install NPSP with CumulusCI
+        if: inputs.deploy
+        working-directory: sources/NPSP
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          cci org import fixtures fixtures
+          cci flow run dev_org --org fixtures
+
+      - name: Deploy the sample projects of source-deploy-retrieve
+        if: inputs.deploy
+        working-directory: sources/source-deploy-retrieve/test/snapshot/sampleProjects
+        run: |
+          while read -r directory; do
+            echo "::group::$directory"
+            sf project deploy start --metadata-dir "$directory" --target-org fixtures --wait 60
+            echo "::endgroup::"
+          done < "$GITHUB_WORKSPACE/org/source-deploy-retrieve-samples.txt"
+
+      - name: Retrieve the org at each API version
+        run: |
+          sf project generate --name work --output-dir "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/work"
+          for version in 66.0 67.0 68.0; do
+            echo "::group::$version"
+            sf project generate manifest --from-org fixtures --api-version "$version" --output-dir manifests --name "$version"
+            sf project retrieve start --manifest "manifests/$version.xml" --target-org fixtures \
+              --api-version "$version" --target-metadata-dir "retrieved/$version" --unzip --wait 120
+            rm -r "$GITHUB_WORKSPACE/retrieved/$version"
+            mv "retrieved/$version/unpackaged/unpackaged" "$GITHUB_WORKSPACE/retrieved/$version"
+            echo "::endgroup::"
+          done
+          cp manifests/68.0.xml "$GITHUB_WORKSPACE/org/manifest.xml"
+
+      - name: Open a pull request with the retrieve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add --all retrieved org/manifest.xml
+          if git diff --cached --quiet; then
+            echo "The retrieve matches the repository; nothing to commit."
+            exit 0
+          fi
+          branch="retrieve/run-$GITHUB_RUN_ID"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --create "$branch"
+          git commit --quiet --message "Retrieve the scratch org at 66.0, 67.0 and 68.0"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Retrieve the scratch org at 66.0, 67.0 and 68.0" \
+            --body "Retrieved by workflow run $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID from the scratch org of the \`scratch\` environment."

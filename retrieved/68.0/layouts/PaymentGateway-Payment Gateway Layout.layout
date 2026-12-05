@@ -11,8 +11,12 @@
                 <field>PaymentGatewayName</field>
             </layoutItems>
             <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>MerchantAccountId</field>
+                <behavior>Edit</behavior>
+                <field>PaymentGatewayProviderId</field>
+            </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>MerchantCredentialId</field>
             </layoutItems>
             <layoutItems>
                 <behavior>Required</behavior>
@@ -27,17 +31,7 @@
                 <field>Comments</field>
             </layoutItems>
         </layoutColumns>
-        <layoutColumns>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>PaymentGatewayProviderId</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>MerchantCredentialId</field>
-            </layoutItems>
-        </layoutColumns>
-        <style>TwoColumnsLeftToRight</style>
+        <style>OneColumn</style>
     </layoutSections>
     <layoutSections>
         <customLabel>false</customLabel>

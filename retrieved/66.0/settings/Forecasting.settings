@@ -223,6 +223,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -233,6 +237,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -306,9 +542,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -456,6 +751,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -466,6 +765,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -539,9 +1070,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -693,6 +1283,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -703,6 +1297,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -777,9 +1603,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -927,6 +1812,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -937,6 +1826,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -1010,9 +2131,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -1164,6 +2344,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -1174,6 +2358,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -1248,9 +2664,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -1398,6 +2873,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -1408,6 +2887,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -1481,9 +3192,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -1635,6 +3405,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -1645,6 +3419,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -1719,9 +3725,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -1869,6 +3934,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -1879,6 +3948,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -1952,9 +4253,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -2106,6 +4466,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -2116,6 +4480,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -2190,9 +4786,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -2340,6 +4995,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -2350,6 +5009,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -2423,9 +5314,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -2577,6 +5527,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -2587,6 +5541,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -2661,9 +5847,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>
@@ -2811,6 +6056,10 @@
             <label>Fiscal Period</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
+            <field>OPPORTUNITY.RECORDTYPE</field>
+            <label>Opportunity Record Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <label>Last Activity</label>
         </opportunityListFieldsLabelMappings>
@@ -2821,6 +6070,238 @@
         <opportunityListFieldsLabelMappings>
             <field>OPPORTUNITY.LAST_UPDATE</field>
             <label>Last Modified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKy</field>
+            <label>_SYSTEM: HOUSEHOLD CONTACT ROLEPROCESSOR</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTI</field>
+            <label>Acknowledgment Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTJ</field>
+            <label>Acknowledgment Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTK</field>
+            <label>Ask Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTM</field>
+            <label>Batch</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTL</field>
+            <label>Batch Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTN</field>
+            <label>Closed Lost Reason</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuKx</field>
+            <label>Combined Rollup Fieldset</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGB</field>
+            <label>Contact Id for Role</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTP</field>
+            <label>Disable Contact Role Automation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGC</field>
+            <label>Do Not Automatically Create Payment</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTO</field>
+            <label>Elevate Recurring Id</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTQ</field>
+            <label>Fair Market Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTR</field>
+            <label>Gift Strategy</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTS</field>
+            <label>Grant Contract Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTT</field>
+            <label>Grant Contract Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTU</field>
+            <label>Grant Period End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTV</field>
+            <label>Grant Period Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTX</field>
+            <label>Grant Requirements Website</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTY</field>
+            <label>Honoree Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTZ</field>
+            <label>Honoree Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTa</field>
+            <label>Honoree Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTb</field>
+            <label>In-Kind Description</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTc</field>
+            <label>In-Kind Donor Declared Value</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTd</field>
+            <label>In-Kind Type</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTe</field>
+            <label>Is Grant Renewal</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGS</field>
+            <label>Is Opp From Individual</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTi</field>
+            <label>Matching Gift</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTf</field>
+            <label>Matching Gift Account</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTg</field>
+            <label>Matching Gift Employer</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTh</field>
+            <label>Matching Gift Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGD</field>
+            <label>Member Level</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGE</field>
+            <label>Membership End Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGF</field>
+            <label>Membership Origin</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGG</field>
+            <label>Membership Start Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvWo</field>
+            <label>Next Deliverable Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTj</field>
+            <label>Notification Message</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTk</field>
+            <label>Notification Preference</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTl</field>
+            <label>Notification Recipient Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTm</field>
+            <label>Notification Recipient Email</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTn</field>
+            <label>Notification Recipient Information</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTo</field>
+            <label>Notification Recipient Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGK</field>
+            <label>Number of Payments</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGL</field>
+            <label>Payment Amount Received</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGJ</field>
+            <label>Payment Writeoff Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTp</field>
+            <label>Previous Grant/Gift Opportunity</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTr</field>
+            <label>Primary Contact</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTq</field>
+            <label>Primary Contact Campaign Member Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTW</field>
+            <label>Program Areas</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTs</field>
+            <label>Qualified Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuST</field>
+            <label>Recurring Donation</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvX0</field>
+            <label>Recurring Donation Installment Name</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTt</field>
+            <label>Recurring Donation Installment Number</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGuGR</field>
+            <label>Remaining Balance</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTu</field>
+            <label>Requested Amount</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTv</field>
+            <label>Tribute Notification Date</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTw</field>
+            <label>Tribute Notification Status</label>
+        </opportunityListFieldsLabelMappings>
+        <opportunityListFieldsLabelMappings>
+            <field>00Ndq00000mGvTx</field>
+            <label>Tribute Type</label>
         </opportunityListFieldsLabelMappings>
         <opportunityListFieldsLabelMappings>
             <field>PARTNER.NAME</field>
@@ -2894,9 +6375,68 @@
             <field>OPPORTUNITY.FISCAL_YEAR</field>
             <field>OPPORTUNITY.FISCAL_QUARTER</field>
             <field>OPPORTUNITY.FISCAL_PERIOD</field>
+            <field>OPPORTUNITY.RECORDTYPE</field>
             <field>OPPORTUNITY.LAST_ACTIVITY</field>
             <field>OPPORTUNITY.CREATED_DATE</field>
             <field>OPPORTUNITY.LAST_UPDATE</field>
+            <field>00Ndq00000mGuKy</field>
+            <field>00Ndq00000mGvTI</field>
+            <field>00Ndq00000mGvTJ</field>
+            <field>00Ndq00000mGvTK</field>
+            <field>00Ndq00000mGvTM</field>
+            <field>00Ndq00000mGvTL</field>
+            <field>00Ndq00000mGvTN</field>
+            <field>00Ndq00000mGuKx</field>
+            <field>00Ndq00000mGuGB</field>
+            <field>00Ndq00000mGvTP</field>
+            <field>00Ndq00000mGuGC</field>
+            <field>00Ndq00000mGvTO</field>
+            <field>00Ndq00000mGvTQ</field>
+            <field>00Ndq00000mGvTR</field>
+            <field>00Ndq00000mGvTS</field>
+            <field>00Ndq00000mGvTT</field>
+            <field>00Ndq00000mGvTU</field>
+            <field>00Ndq00000mGvTV</field>
+            <field>00Ndq00000mGvTX</field>
+            <field>00Ndq00000mGvTY</field>
+            <field>00Ndq00000mGvTZ</field>
+            <field>00Ndq00000mGvTa</field>
+            <field>00Ndq00000mGvTb</field>
+            <field>00Ndq00000mGvTc</field>
+            <field>00Ndq00000mGvTd</field>
+            <field>00Ndq00000mGvTe</field>
+            <field>00Ndq00000mGuGS</field>
+            <field>00Ndq00000mGvTi</field>
+            <field>00Ndq00000mGvTf</field>
+            <field>00Ndq00000mGvTg</field>
+            <field>00Ndq00000mGvTh</field>
+            <field>00Ndq00000mGuGD</field>
+            <field>00Ndq00000mGuGE</field>
+            <field>00Ndq00000mGuGF</field>
+            <field>00Ndq00000mGuGG</field>
+            <field>00Ndq00000mGvWo</field>
+            <field>00Ndq00000mGvTj</field>
+            <field>00Ndq00000mGvTk</field>
+            <field>00Ndq00000mGvTl</field>
+            <field>00Ndq00000mGvTm</field>
+            <field>00Ndq00000mGvTn</field>
+            <field>00Ndq00000mGvTo</field>
+            <field>00Ndq00000mGuGK</field>
+            <field>00Ndq00000mGuGL</field>
+            <field>00Ndq00000mGuGJ</field>
+            <field>00Ndq00000mGvTp</field>
+            <field>00Ndq00000mGvTr</field>
+            <field>00Ndq00000mGvTq</field>
+            <field>00Ndq00000mGvTW</field>
+            <field>00Ndq00000mGvTs</field>
+            <field>00Ndq00000mGuST</field>
+            <field>00Ndq00000mGvX0</field>
+            <field>00Ndq00000mGvTt</field>
+            <field>00Ndq00000mGuGR</field>
+            <field>00Ndq00000mGvTu</field>
+            <field>00Ndq00000mGvTv</field>
+            <field>00Ndq00000mGvTw</field>
+            <field>00Ndq00000mGvTx</field>
             <field>PARTNER.NAME</field>
             <field>TERR_NAME</field>
             <field>TERR_DESC</field>

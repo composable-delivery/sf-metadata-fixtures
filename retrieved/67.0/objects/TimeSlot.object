@@ -147,6 +147,11 @@
         <type>MasterDetail</type>
     </fields>
     <fields>
+        <fullName>RecordsetFilterCriteriaId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>StartTime</fullName>
         <trackHistory>false</trackHistory>
     </fields>

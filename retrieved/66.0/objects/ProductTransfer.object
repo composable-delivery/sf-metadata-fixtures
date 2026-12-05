@@ -147,6 +147,10 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>IsSent</fullName>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>OwnerId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
@@ -155,6 +159,9 @@
         <fullName>Product2Id</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Product2TransferRecordMode</fullName>
     </fields>
     <fields>
         <fullName>ProductRequestId</fullName>
@@ -277,5 +284,5 @@
         <searchResultsAdditionalFields>Shipment</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>ReturnOrderLineItem</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

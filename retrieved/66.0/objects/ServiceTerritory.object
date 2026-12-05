@@ -134,6 +134,11 @@
         <trackHistory>false</trackHistory>
     </fields>
     <fields>
+        <fullName>AvgTravelTime</fullName>
+        <inlineHelpText>Enter the average travel time for this service territory. The value is added to the Work Capacity Usage for each scheduled service appointment in the service territory.</inlineHelpText>
+        <trackHistory>false</trackHistory>
+    </fields>
+    <fields>
         <fullName>Description</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -166,6 +171,11 @@
         <type>Lookup</type>
     </fields>
     <fields>
+        <fullName>SchedulingConstraintId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
         <fullName>SelfCheckInUrl</fullName>
         <trackHistory>false</trackHistory>
     </fields>
@@ -177,6 +187,16 @@
         <fullName>TopLevelTerritoryId</fullName>
         <trackHistory>false</trackHistory>
         <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>TravelModeId</fullName>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>TravelTimeBuffer</fullName>
+        <inlineHelpText>Add additional time to driving time, such as time to find parking or to walk to the site. This value overrides the Travel Time Buffer value defined in Field Service Settings | Scheduling | Routing.</inlineHelpText>
+        <trackHistory>false</trackHistory>
     </fields>
     <fields>
         <fullName>TypicalInTerritoryTravelTime</fullName>
@@ -204,5 +224,5 @@
         <searchResultsAdditionalFields>LAST_UPDATE</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>LastModifiedBy</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

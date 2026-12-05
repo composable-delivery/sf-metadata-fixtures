@@ -179,5 +179,5 @@
         <searchResultsAdditionalFields>QuantityOnHand</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>QuantityAvailable</searchResultsAdditionalFields>
     </searchLayouts>
-    <sharingModel>Private</sharingModel>
+    <sharingModel>ReadWrite</sharingModel>
 </CustomObject>

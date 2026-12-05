@@ -65,10 +65,6 @@
                 <behavior>Edit</behavior>
                 <field>RefundedAmount</field>
             </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>PaymentCreditedAmount</field>
-            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
@@ -90,10 +86,6 @@
             <layoutItems>
                 <behavior>Edit</behavior>
                 <field>PendingReverseAuthAmount</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>ReservedBalanceTotalAmount</field>
             </layoutItems>
         </layoutColumns>
         <style>TwoColumnsLeftToRight</style>

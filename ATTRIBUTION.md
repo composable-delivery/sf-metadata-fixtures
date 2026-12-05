@@ -1,6 +1,6 @@
 # Attribution
 
-The metadata under `retrieved/` has two sources. Both reached this repository the same way: a
+The metadata under `retrieved/` has three sources. All reached this repository the same way: a
 Metadata API retrieve of one scratch org.
 
 ## Salesforce org metadata
@@ -13,10 +13,43 @@ controllers, and the sample content Salesforce ships with those features.
 - **Copyright**: © Salesforce, Inc.
 - **Licence**: none is stated for it here
 
+## Nonprofit Success Pack (NPSP)
+
+NPSP was deployed to the org unmanaged, with no namespace, by its own CumulusCI flow `dev_org`.
+Its components are in the retrieve as the org returned them: Apex classes and triggers,
+Lightning web components, Aura components, custom objects, custom metadata records, layouts,
+reports, static resources and more.
+
+- **Repository**: [SalesforceFoundation/NPSP](https://github.com/SalesforceFoundation/NPSP)
+- **Commit**: `f5072b44781e7f31cb396c6919cfa7d0ead0ec6a`
+- **Directories deployed**: `force-app`, and under `unpackaged`: `pre`, `post`,
+  `config/core_instrumentation_mock_classes`, `config/delete` and `config/dev`
+- **Copyright**: © 2015 Salesforce.org
+- **Licence**: BSD-3-Clause, in `LICENSES/NPSP-LICENSE.txt`
+
+The flow first installs the managed packages NPSP depends on. They are in the retrieve as
+`installedPackages/*.installedPackage`, and the objects and fields they add carry their namespace
+prefixes. Each is published by Salesforce.org from a repository of
+[SalesforceFoundation](https://github.com/SalesforceFoundation) under BSD-3-Clause.
+
+| Package | Namespace | Version installed | Repository |
+|---|---|---|---|
+| Contacts & Organizations | `npe01` | 3.24 (Beta 1) | `Contacts_and_Organizations` |
+| Households | `npo02` | 3.19 | `Households` |
+| Recurring Donations | `npe03` | 3.26 | `Recurring_Donations` |
+| Relationships | `npe4` | 3.16 | `Relationships` |
+| Affiliations | `npe5` | 3.14 | `Affiliations` |
+
+The static resource `CumulusStaticResources` is one archive that holds third-party libraries as
+NPSP's repository carries them, unchanged: jQuery, jQuery UI, the jQuery tablesorter plugin,
+Bootstrap, Moment.js, typeahead.js, arbor.js, CollapsibleLists, Transparency and the Salesforce
+Lightning Design System. Each belongs to its own authors under its own licence.
+
 ## Sample projects of source-deploy-retrieve
 
 Eight sample projects were deployed to the org before the retrieve, so their components are in
-the retrieve as the org returned them.
+the retrieve as the org returned them. `org/source-deploy-retrieve-samples.txt` lists the
+directories deployed.
 
 - **Repository**: [forcedotcom/source-deploy-retrieve](https://github.com/forcedotcom/source-deploy-retrieve)
 - **Commit**: `cd42d0ec964fa898c093f153e02c436e2deb6efa`

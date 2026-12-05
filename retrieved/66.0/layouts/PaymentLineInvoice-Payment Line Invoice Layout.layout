@@ -66,7 +66,7 @@
         <customLabel>false</customLabel>
         <detailHeading>true</detailHeading>
         <editHeading>true</editHeading>
-        <label>Additional Information</label>
+        <label>AdditionalInformation</label>
         <layoutColumns>
             <layoutItems>
                 <behavior>Edit</behavior>
@@ -78,7 +78,7 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
-                <field>AppliedDate</field>
+                <field>UnappliedDate</field>
             </layoutItems>
         </layoutColumns>
         <layoutColumns>
@@ -88,11 +88,7 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
-                <field>EffectiveDate</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>UnappliedDate</field>
+                <field>AppliedDate</field>
             </layoutItems>
         </layoutColumns>
         <style>TwoColumnsLeftToRight</style>
@@ -101,7 +97,7 @@
         <customLabel>false</customLabel>
         <detailHeading>true</detailHeading>
         <editHeading>true</editHeading>
-        <label>System Information</label>
+        <label>SystemInformation</label>
         <layoutColumns>
             <layoutItems>
                 <behavior>Readonly</behavior>
