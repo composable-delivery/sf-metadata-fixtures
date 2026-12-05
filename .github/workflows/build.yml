@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       deploy:
-        description: Deploy the sources before retrieving
+        description: Deploy the sources before retrieving. For a new org only - one sample does not deploy a second time.
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: write
@@ -40,14 +40,14 @@ jobs:
       - uses: actions/checkout@v5
 
       - uses: actions/checkout@v5
-        if: github.event_name == 'push' || inputs.deploy
+        if: inputs.deploy
         with:
           repository: SalesforceFoundation/NPSP
           ref: ${{ env.NPSP_COMMIT }}
           path: sources/NPSP
 
       - uses: actions/checkout@v5
-        if: github.event_name == 'push' || inputs.deploy
+        if: inputs.deploy
         with:
           repository: forcedotcom/source-deploy-retrieve
           ref: ${{ env.SOURCE_DEPLOY_RETRIEVE_COMMIT }}
@@ -73,7 +73,7 @@ jobs:
           sf org display --target-org fixtures --json | jq '.result | {status, expirationDate, apiVersion}'
 
       - name: Install NPSP with CumulusCI
-        if: github.event_name == 'push' || inputs.deploy
+        if: inputs.deploy
         working-directory: sources/NPSP
         env:
           # The org is a scratch org. CumulusCI cannot learn that from a login by auth URL, and
@@ -85,7 +85,7 @@ jobs:
           cci flow run dev_org --org fixtures
 
       - name: Deploy the sample projects of source-deploy-retrieve
-        if: github.event_name == 'push' || inputs.deploy
+        if: inputs.deploy
         working-directory: sources/source-deploy-retrieve/test/snapshot/sampleProjects
         run: |
           while read -r directory; do
