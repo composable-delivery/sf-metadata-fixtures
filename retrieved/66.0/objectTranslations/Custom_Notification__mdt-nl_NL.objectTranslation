@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Aangepaste kennisgeving</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Aangepaste kennisgevingen</value>
+    </caseValues>
+    <fields>
+        <label>Doelgroepimplementatie</label>
+        <name>Audience_Implementation__c</name>
+    </fields>
+    <fields>
+        <label>IsActive</label>
+        <name>IsActive__c</name>
+    </fields>
+    <fields>
+        <label>Kennisgevingskanaal</label>
+        <name>Notification_Channel__c</name>
+    </fields>
+    <fields>
+        <label>Implementatie van kennisgevingsinhoud</label>
+        <name>Notification_Content_Implementation__c</name>
+    </fields>
+    <fields>
+        <label>Omleidings-URL</label>
+        <name>Redirect_URL__c</name>
+    </fields>
+    <gender>Feminine</gender>
+</CustomObjectTranslation>

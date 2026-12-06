@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Crédito indireto parcial</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Créditos indiretos parciais</value>
+    </caseValues>
+    <fields>
+        <help>O valor a ser creditado indiretamente.</help>
+        <label>Valor</label>
+        <name>Amount__c</name>
+    </fields>
+    <fields>
+        <help>O nome completo do contato que recebe esse crédito indireto (somente leitura).</help>
+        <label>Nome do contato</label>
+        <name>Contact_Name__c</name>
+    </fields>
+    <fields>
+        <help>A função de contato de oportunidade a que este crédito indireto se aplica.</help>
+        <label>ID de função de contato</label>
+        <name>Contact_Role_ID__c</name>
+    </fields>
+    <fields>
+        <help>Pesquisa no contato que recebe esse crédito indireto.</help>
+        <label>Contato</label>
+        <name>Contact__c</name>
+        <relationshipLabel>Créditos indiretos parciais</relationshipLabel>
+    </fields>
+    <fields>
+        <help>A oportunidade a que este crédito indireto se aplica.</help>
+        <label>Oportunidade</label>
+        <name>Opportunity__c</name>
+        <relationshipLabel>Créditos indiretos parciais</relationshipLabel>
+    </fields>
+    <fields>
+        <help>A função desse crédito indireto.</help>
+        <label>Nome da função</label>
+        <name>Role_Name__c</name>
+    </fields>
+    <gender>Masculine</gender>
+    <layouts>
+        <layout>Partial Soft Credit Layout</layout>
+        <sections>
+            <label>Links personalizados</label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Nome do crédito indireto parcial</nameFieldLabel>
+    <webLinks>
+        <label>Gerenciar créditos indiretos</label>
+        <name>Manage_Soft_Credits</name>
+    </webLinks>
+</CustomObjectTranslation>

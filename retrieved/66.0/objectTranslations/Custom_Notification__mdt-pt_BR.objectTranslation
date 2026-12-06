@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Notificação personalizada</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Notificações personalizadas</value>
+    </caseValues>
+    <fields>
+        <label>Implementação do público-alvo</label>
+        <name>Audience_Implementation__c</name>
+    </fields>
+    <fields>
+        <label>IsActive</label>
+        <name>IsActive__c</name>
+    </fields>
+    <fields>
+        <label>Canal de notificação</label>
+        <name>Notification_Channel__c</name>
+    </fields>
+    <fields>
+        <label>Implementação de conteúdo de notificação</label>
+        <name>Notification_Content_Implementation__c</name>
+    </fields>
+    <fields>
+        <label>URL de redirecionamento</label>
+        <name>Redirect_URL__c</name>
+    </fields>
+    <gender>Feminine</gender>
+</CustomObjectTranslation>

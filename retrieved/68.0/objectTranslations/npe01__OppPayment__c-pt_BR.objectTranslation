@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Pagamento</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Pagamentos</value>
+    </caseValues>
+    <fieldSets>
+        <label>Assistente de pagamento FS</label>
+        <name>Payment_WizardFS</name>
+    </fieldSets>
+    <fields>
+        <help>O código SEC (Standard Entry Class, classe de entrada padrão) usado para esta transação da ACH.</help>
+        <label>Código ACH</label>
+        <name>ACH_Code__c</name>
+    </fields>
+    <fields>
+        <help>Os últimos quatro dígitos da conta bancária usada para esta transação.</help>
+        <label>ACH Últimos 4</label>
+        <name>ACH_Last_4__c</name>
+    </fields>
+    <fields>
+        <help>Data e hora em que a transação foi autorizada.</help>
+        <label>Data de autorização</label>
+        <name>Authorized_Date__c</name>
+    </fields>
+    <fields>
+        <help>A data e a hora exatas (até o milissegundo) do gateway de pagamento no qual essa transação foi autorizada com sucesso.</help>
+        <label>Datahora UTC de autorização</label>
+        <name>Authorized_UTC_Timestamp__c</name>
+    </fields>
+    <fields>
+        <help>O lote que definiu este Pagamento como realizado. Este campo é preenchido automaticamente com base nas Configurações de número de lote nas Configurações do NPSP.</help>
+        <label>Número de lote</label>
+        <name>Batch_Number__c</name>
+    </fields>
+    <fields>
+        <help>O mês de vencimento do cartão utilizado nesta transação.</help>
+        <label>Mês de vencimento do cartão</label>
+        <name>Card_Expiration_Month__c</name>
+    </fields>
+    <fields>
+        <help>O ano de vencimento do cartão utilizado nesta transação.</help>
+        <label>Ano de vencimento do cartão</label>
+        <name>Card_Expiration_Year__c</name>
+    </fields>
+    <fields>
+        <help>Os últimos quatro dígitos do cartão usado para esta transação.</help>
+        <label>Últimos 4 dígitos</label>
+        <name>Card_Last_4__c</name>
+    </fields>
+    <fields>
+        <help>A operadora do cartão usado para esta transação.</help>
+        <label>Operadora de cartões</label>
+        <name>Card_Network__c</name>
+    </fields>
+    <fields>
+        <label>Tipo de débito</label>
+        <name>DebitType__c</name>
+        <picklistValues>
+            <masterLabel>Chargeback</masterLabel>
+            <translation>Estorno</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Partial Refund</masterLabel>
+            <translation>Reembolso parcial</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Refund</masterLabel>
+            <translation>Reembolso</translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <help>O valor que o doador pagou além do valor da doação, muitas vezes para ajudar a cobrir as taxas de transação ou para adicionar uma gorjeta à doação.</help>
+        <label>Valor da cobertura do doador</label>
+        <name>Donor_Cover_Amount__c</name>
+    </fields>
+    <fields>
+        <help>Somente para reembolsos. Mostra o ID da transação de pagamento original do Elevate.</help>
+        <label>ID de pgmt. original do Elevate</label>
+        <name>Elevate_Original_Payment_ID__c</name>
+    </fields>
+    <fields>
+        <help>Fornece detalhes sobre por que uma transação foi recusada.</help>
+        <label>API de pgmt. Elevate Motivo da recusa</label>
+        <name>Elevate_Payment_API_Declined_Reason__c</name>
+    </fields>
+    <fields>
+        <help>O valor de status da API para este registro de Pagamento conectado ao Elevate.</help>
+        <label>Status da API de pgmt. do Elevate</label>
+        <name>Elevate_Payment_API_Status__c</name>
+    </fields>
+    <fields>
+        <help>Data e hora em que a transação foi criada.</help>
+        <label>Data de criação do pgmt. do Elevate</label>
+        <name>Elevate_Payment_Created_Date__c</name>
+    </fields>
+    <fields>
+        <help>A data e a hora exatas (até o milissegundo) do Elevate em que a transação foi criada.</help>
+        <label>Datahora UTC de criação de pgmt. Elevate</label>
+        <name>Elevate_Payment_Created_UTC_Timestamp__c</name>
+    </fields>
+    <fields>
+        <help>O ID exclusivo para esta transação do Elevate.</help>
+        <label>ID de pagamento do Elevate</label>
+        <name>Elevate_Payment_ID__c</name>
+    </fields>
+    <fields>
+        <help>A taxa de transação cobrada pelo Elevate.</help>
+        <label>Taxa de transação do Elevate</label>
+        <name>Elevate_Transaction_Fee__c</name>
+    </fields>
+    <fields>
+        <help>O ID do gateway de pagamento que processou a transação.</help>
+        <label>ID do gateway</label>
+        <name>Gateway_ID__c</name>
+    </fields>
+    <fields>
+        <help>O ID exclusivo para esta transação do gateway de pagamento.</help>
+        <label>ID de pgmt. do gateway</label>
+        <name>Gateway_Payment_ID__c</name>
+    </fields>
+    <fields>
+        <help>A taxa de transação cobrada pelo seu gateway de pagamento.</help>
+        <label>Taxa de transação do gateway</label>
+        <name>Gateway_Transaction_Fee__c</name>
+    </fields>
+    <fields>
+        <help>O ID do sistema em que a transação foi iniciada.</help>
+        <label>ID de origem</label>
+        <name>Origin_ID__c</name>
+    </fields>
+    <fields>
+        <help>O nome do sistema em que a transação foi iniciada.</help>
+        <label>Nome de origem</label>
+        <name>Origin_Name__c</name>
+    </fields>
+    <fields>
+        <help>O tipo de sistema usado para iniciar a transação. Os valores disponíveis incluem Hub de interações, Página de doações, API de pagamentos, Salesforce.</help>
+        <label>Tipo de origem</label>
+        <name>Origin_Type__c</name>
+    </fields>
+    <fields>
+        <help>A transação de pagamento original associada a este registro.</help>
+        <label>Pagamento original</label>
+        <name>OriginalPayment__c</name>
+        <relationshipLabel>Reembolsos</relationshipLabel>
+    </fields>
+    <fields>
+        <help>Data de confirmação</help>
+        <label>Data de confirmação do pagamento</label>
+        <name>Payment_Acknowledged_Date__c</name>
+    </fields>
+    <fields>
+        <help>Status de confirmação deste pagamento.</help>
+        <label>Status de confirmação do pagamento</label>
+        <name>Payment_Acknowledgment_Status__c</name>
+        <picklistValues>
+            <masterLabel>Acknowledged</masterLabel>
+            <translation>Confirmado</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Do Not Acknowledge</masterLabel>
+            <translation>Não confirmar</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>To Be Acknowledged</masterLabel>
+            <translation>A ser confirmado</translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <help>A soma das taxas de transação cobradas pelo Elevate e pelo gateway de pagamento.</help>
+        <label>Taxas totais de transação</label>
+        <name>Total_Transaction_Fees__c</name>
+    </fields>
+    <fields>
+        <help>Indica o tipo de transação.</help>
+        <label>Tipo</label>
+        <name>Type__c</name>
+    </fields>
+    <fields>
+        <label><!-- Check/Reference Number --></label>
+        <name>npe01__Check_Reference_Number__c</name>
+    </fields>
+    <fields>
+        <label><!-- Custom Payment Field --></label>
+        <name>npe01__Custom_Payment_Field__c</name>
+    </fields>
+    <fields>
+        <label><!-- Opportunity --></label>
+        <name>npe01__Opportunity__c</name>
+        <relationshipLabel><!-- Payments --></relationshipLabel>
+    </fields>
+    <fields>
+        <label><!-- Paid --></label>
+        <name>npe01__Paid__c</name>
+    </fields>
+    <fields>
+        <label><!-- Payment Amount --></label>
+        <name>npe01__Payment_Amount__c</name>
+    </fields>
+    <fields>
+        <label><!-- Payment Date --></label>
+        <name>npe01__Payment_Date__c</name>
+    </fields>
+    <fields>
+        <label><!-- Payment Method --></label>
+        <name>npe01__Payment_Method__c</name>
+        <picklistValues>
+            <masterLabel>ACH</masterLabel>
+            <translation>ACH</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Cash</masterLabel>
+            <translation>Dinheiro</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Check</masterLabel>
+            <translation>Cheque</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Credit Card</masterLabel>
+            <translation>Cartão de crédito</translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>PayPal</masterLabel>
+            <translation>PayPal</translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <label><!-- Scheduled Date --></label>
+        <name>npe01__Scheduled_Date__c</name>
+    </fields>
+    <fields>
+        <label><!-- Written Off --></label>
+        <name>npe01__Written_Off__c</name>
+    </fields>
+    <gender>Masculine</gender>
+    <layouts>
+        <layout>Payment Layout</layout>
+        <sections>
+            <label>Links personalizados</label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <nameFieldLabel>Número do pagamento</nameFieldLabel>
+    <quickActions>
+        <aspect>Master</aspect>
+        <label>Atualização rápida</label>
+        <name>Quick_Update</name>
+    </quickActions>
+    <quickActions>
+        <aspect>Master</aspect>
+        <label>Reembolso</label>
+        <name>Refund</name>
+    </quickActions>
+    <webLinks>
+        <label><!-- Schedule_Payments --></label>
+        <name>npe01__Schedule_Payments</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Writeoff_Payments --></label>
+        <name>npe01__Writeoff_Payments</name>
+    </webLinks>
+</CustomObjectTranslation>

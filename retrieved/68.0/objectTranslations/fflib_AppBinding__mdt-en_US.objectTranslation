@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Application Binding</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Application Bindings</value>
+    </caseValues>
+    <fields>
+        <help><!-- Use this field to specify the SObject API name to bind to when the &quot;Binding Object&quot; field does not list that particular SObject.  Only specify the &quot;Binding Object&quot; field or this one; not both. --></help>
+        <label><!-- Binding Object Alternate --></label>
+        <name>BindingObjectAlternate__c</name>
+    </fields>
+    <fields>
+        <label><!-- Binding Object --></label>
+        <name>BindingObject__c</name>
+    </fields>
+    <fields>
+        <label><!-- Binding Sequence --></label>
+        <name>BindingSequence__c</name>
+    </fields>
+    <fields>
+        <label><!-- Implementation Type --></label>
+        <name>ImplementationType__c</name>
+    </fields>
+    <fields>
+        <label><!-- Interface Type --></label>
+        <name>InterfaceType__c</name>
+    </fields>
+    <fields>
+        <label><!-- Sharing mode --></label>
+        <name>SharingMode__c</name>
+        <picklistValues>
+            <masterLabel>Inherited Sharing</masterLabel>
+            <translation><!-- Inherited Sharing --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>None</masterLabel>
+            <translation><!-- None --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>With Sharing</masterLabel>
+            <translation><!-- With Sharing --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Without Sharing</masterLabel>
+            <translation><!-- Without Sharing --></translation>
+        </picklistValues>
+    </fields>
+    <fields>
+        <help><!-- Type of binding or Logical layers of functionality --></help>
+        <label><!-- Binding Type --></label>
+        <name>Type__c</name>
+        <picklistValues>
+            <masterLabel>Controller</masterLabel>
+            <translation><!-- Controller --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Domain</masterLabel>
+            <translation><!-- Domain --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Event Listener</masterLabel>
+            <translation><!-- Event Listener --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Miscellaneous</masterLabel>
+            <translation><!-- Miscellaneous --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Module</masterLabel>
+            <translation><!-- Module --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Selector</masterLabel>
+            <translation><!-- Selector --></translation>
+        </picklistValues>
+        <picklistValues>
+            <masterLabel>Service</masterLabel>
+            <translation><!-- Service --></translation>
+        </picklistValues>
+    </fields>
+    <layouts>
+        <layout>Binding Layout</layout>
+        <sections>
+            <label><!-- Binding --></label>
+            <section>Binding</section>
+        </sections>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Only specify the &quot;Binding Object&quot; field or the &quot;Binding Object Alternate&quot; field; not both. --></errorMessage>
+        <name>BindObj_Or_BindObjAlt</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- An Interface Type is required for Service class Bindings --></errorMessage>
+        <name>Require_Interface_Type_For_Services</name>
+    </validationRules>
+</CustomObjectTranslation>
