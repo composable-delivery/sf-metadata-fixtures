@@ -22,9 +22,9 @@ deployed to that org.
 
 | API version | Files | Metadata folders | Metadata types |
 |---|---|---|---|
-| 66.0 | 7,673 | 73 | 292 |
-| 67.0 | 7,683 | 73 | 306 |
-| 68.0 | 7,717 | 74 | 337 |
+| 66.0 | 7,707 | 75 | 295 |
+| 67.0 | 7,721 | 75 | 309 |
+| 68.0 | 7,755 | 76 | 340 |
 
 A metadata type is counted by the root element of a file, so each settings type counts once.
 
