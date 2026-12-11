@@ -276,6 +276,7 @@
     <pluralLabel>GAU Allocations</pluralLabel>
     <searchLayouts/>
     <sharingModel>ReadWrite</sharingModel>
+    <startsWith>Vowel</startsWith>
     <visibility>Public</visibility>
     <webLinks>
         <fullName>Manage_Allocations</fullName>

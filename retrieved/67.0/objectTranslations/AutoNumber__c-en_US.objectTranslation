@@ -42,5 +42,5 @@
         <label><!-- Starting Number --></label>
         <name>Starting_Number__c</name>
     </fields>
-    <startsWith>Consonant</startsWith>
+    <startsWith>Vowel</startsWith>
 </CustomObjectTranslation>
