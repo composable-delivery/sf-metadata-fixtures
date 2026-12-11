@@ -1198,6 +1198,11 @@
         <name>ApexPage</name>
     </types>
     <types>
+        <members>Built_Suite</members>
+        <name>ApexTestSuite</name>
+    </types>
+    <types>
+        <members>Built_Record_Inactive</members>
         <members>TDTM_Account</members>
         <members>TDTM_AccountSoftCredit</members>
         <members>TDTM_Address</members>
@@ -1349,6 +1354,7 @@
         <name>CompactLayout</name>
     </types>
     <types>
+        <members>Built_App</members>
         <members>CPQIntegrationUserApp</members>
         <name>ConnectedApp</name>
     </types>
@@ -1381,6 +1387,7 @@
         <members>standard__LightningSales</members>
         <members>standard__LightningSalesConsole</members>
         <members>standard__LightningScheduler</members>
+        <members>standard__LightningService</members>
         <members>standard__LoyaltyManagement</members>
         <members>standard__MSJApp</members>
         <members>standard__Marketing</members>
@@ -1408,6 +1415,7 @@
         <members>standard__ServiceConsole</members>
         <members>standard__Shield</members>
         <members>standard__Sites</members>
+        <members>standard__UsageManagement</members>
         <name>CustomApplication</name>
     </types>
     <types>
@@ -1527,6 +1535,19 @@
         <members>Broker__c.Picture_IMG__c</members>
         <members>Broker__c.Picture__c</members>
         <members>Broker__c.Title__c</members>
+        <members>Built_Record__c.Amount__c</members>
+        <members>Built_Record__c.Count__c</members>
+        <members>Built_Record__c.Due__c</members>
+        <members>Built_Value__mdt.Day__c</members>
+        <members>Built_Value__mdt.Decimal__c</members>
+        <members>Built_Value__mdt.Email__c</members>
+        <members>Built_Value__mdt.Flag__c</members>
+        <members>Built_Value__mdt.Long__c</members>
+        <members>Built_Value__mdt.Moment__c</members>
+        <members>Built_Value__mdt.Phone__c</members>
+        <members>Built_Value__mdt.Url__c</members>
+        <members>Built_Value__mdt.Whole__c</members>
+        <members>Built_Value__mdt.Words__c</members>
         <members>Contact.Address_Verification_Status__c</members>
         <members>Contact.Batch__c</members>
         <members>Contact.Current_Address__c</members>
@@ -4285,6 +4306,8 @@
         <name>CustomLabels</name>
     </types>
     <types>
+        <members>Built_Value.Empty</members>
+        <members>Built_Value.Filled</members>
         <members>Custom_Notification.Elevate_Advert</members>
         <members>Data_Import_Field_Mapping.Account_1_City</members>
         <members>Data_Import_Field_Mapping.Account_1_Country</members>
@@ -4524,6 +4547,7 @@
         <members>AdvAcctForecastSetPartner</members>
         <members>AdvAcctForecastSetUse</members>
         <members>AgeBandHlthRskAdjFctr</members>
+        <members>AgentSession</members>
         <members>AiEvalCopilotTestCaseRslt</members>
         <members>AiEvalPrmptRagTestCsRslt</members>
         <members>AiEvalPromptTestCaseRslt</members>
@@ -4639,6 +4663,8 @@
         <members>BoardCertification</members>
         <members>BrokerOfRecord</members>
         <members>Broker__c</members>
+        <members>Built_Record__c</members>
+        <members>Built_Value__mdt</members>
         <members>BundleBasedAdjustment</members>
         <members>BusRegAuthTypeDependency</members>
         <members>BusRegAuthorizationType</members>
@@ -4751,6 +4777,8 @@
         <members>ChannelProgramMember</members>
         <members>ChatterActivity</members>
         <members>Claim</members>
+        <members>ClaimCompPlanAllocation</members>
+        <members>ClaimCompensationPlan</members>
         <members>ClaimCovPaymentAdjustment</members>
         <members>ClaimCovReserveAdjustment</members>
         <members>ClaimCoverage</members>
@@ -4764,6 +4792,7 @@
         <members>ClaimParticipant</members>
         <members>ClaimPaymentSummary</members>
         <members>ClaimPayoutPlan</members>
+        <members>ClaimPayoutPlanSchedule</members>
         <members>ClaimRecovery</members>
         <members>ClaimReserveAdjustment</members>
         <members>ClaimTeamMember</members>
@@ -5887,6 +5916,8 @@
         <members>Batch__c-nl_NL</members>
         <members>Batch__c-pt_BR</members>
         <members>Broker__c-en_US</members>
+        <members>Built_Record__c-en_US</members>
+        <members>Built_Value__mdt-en_US</members>
         <members>Campaign-de</members>
         <members>Campaign-en_GB</members>
         <members>Campaign-es</members>
@@ -6342,6 +6373,8 @@
         <members>CommerceDashboards/CommerceOrdersDashboard</members>
         <members>CommerceDashboards/CommercePaymentsDashboard</members>
         <members>CommerceDashboards/CommercePromotionsDashboard</members>
+        <members>Enablement_sfdcSESv61/</members>
+        <members>Enablement_sfdcSESv61/Program_Dashboard_sfdcSESv61</members>
         <name>Dashboard</name>
     </types>
     <types>
@@ -6581,6 +6614,7 @@
         <members>IndustriesSustainability_UtilityBar</members>
         <members>LightningSalesConsole_UtilityBar</members>
         <members>LightningSales_UtilityBar</members>
+        <members>LightningService_UtilityBar</members>
         <members>MediaAdSalesManagement_UtilityBar</members>
         <members>NPSP_Opportunity_Record_Page</members>
         <members>OEConsole_UtilityBar</members>
@@ -6593,6 +6627,7 @@
         <members>RevenueCloudConsole_UtilityBar</members>
         <members>SalesCloudMobile_UtilityBar</members>
         <members>SalesforceContracts_UtilityBar</members>
+        <members>UsageManagement_UtilityBar</members>
         <name>FlexiPage</name>
     </types>
     <types>
@@ -6718,6 +6753,8 @@
         <members>BoardCertification-Board Certification Layout</members>
         <members>BrokerOfRecord-Broker Of Record Layout</members>
         <members>Broker__c-Broker Layout</members>
+        <members>Built_Record__c-Built Record Layout</members>
+        <members>Built_Value__mdt-Built Value Layout</members>
         <members>BundleBasedAdjustment-Bundle Based Adjustment Layout</members>
         <members>BusRegAuthTypeDependency-Business Regulatory Authorization Type Dependency Layout</members>
         <members>BusRegAuthorizationType-Business Regulatory Authorization Type Layout</members>
@@ -8722,6 +8759,7 @@
         <members>sfdcInternalInt__sfdc_nc_constraints_engine_deploy</members>
         <members>sfdcInternalInt__sfdc_platformmetabolism_slagent</members>
         <members>sfdcInternalInt__sfdc_scrt2</members>
+        <members>sfdc_aiplanner_service_permset</members>
         <name>PermissionSet</name>
     </types>
     <types>
@@ -8926,6 +8964,9 @@
         <name>RemoteSiteSetting</name>
     </types>
     <types>
+        <members>Built_Reports/</members>
+        <members>Built_Reports/Built_Joined</members>
+        <members>Built_Reports/Built_Summary</members>
         <members>ChildFolder/</members>
         <members>ChildFolder/Report_in_Child_Folder_qz4</members>
         <members>CommerceBusinessReports/</members>
@@ -8956,6 +8997,19 @@
         <members>EBotR_v5/</members>
         <members>EinsteinBotReports/</members>
         <members>EinsteinBotReports_v2/</members>
+        <members>EnablementDashboardReports_sfdcSESv61/</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Exercise_Completion_Status_by_Section_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Exercise_Completion_Status_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Exercise_Completion_by_Days_to_Complete_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Exercise_Completion_by_User_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Milestone_Completion_Status_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Milestone_Progress_by_User_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Milestone_Progress_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Outcome_Progress_by_User_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Outcome_Progress_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Program_Exercises_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Program_Milestones_sfdcSESv61</members>
+        <members>EnablementDashboardReports_sfdcSESv61/Program_Overview_by_User_sfdcSESv61</members>
         <members>NPSP_Health_Check/</members>
         <members>NPSP_Health_Check/Contacts_Without_Accounts</members>
         <members>NPSP_Health_Check/Empty_Household_Accounts</members>
@@ -8993,6 +9047,9 @@
         <members>Payment_Capture_by_Store</members>
         <members>Payment_Refund_by_Store</members>
         <members>Payment_Summary_by_Store</members>
+        <members>Program_Definition_sfdcSESv61</members>
+        <members>Program_Progress_sfdcSESv61</members>
+        <members>Program_Task_Progress_sfdcSESv61</members>
         <members>flow_orchestration_log_ootb_crt_two_four_eight</members>
         <members>flow_orchestration_run_crt</members>
         <members>flow_orchestration_run_ootb_crt_two_four_eight</members>
@@ -9050,6 +9107,7 @@
         <members>AdvAcctForecastSetPartner</members>
         <members>AdvAcctForecastSetUse</members>
         <members>AgeBandHlthRskAdjFctr</members>
+        <members>AgentSession</members>
         <members>AiEvaluation</members>
         <members>AiGroundingFileRef</members>
         <members>AiGroundingLibFileDef</members>
@@ -9110,6 +9168,7 @@
         <members>BoardCertification</members>
         <members>BrokerOfRecord</members>
         <members>Broker__c</members>
+        <members>Built_Record__c</members>
         <members>BusRegAuthTypeDependency</members>
         <members>BusinessBrand</members>
         <members>BusinessLicense</members>
@@ -9888,6 +9947,7 @@
         <members>BenefitDisbursementAdj</members>
         <members>BiodiversitySummary</members>
         <members>Broker__c</members>
+        <members>Built_Record__c</members>
         <members>BundleBasedAdjustment</members>
         <members>BusRegAuthTypeDependency</members>
         <members>BusRegAuthorizationType</members>
@@ -10115,16 +10175,20 @@
         <name>WebLink</name>
     </types>
     <types>
+        <members>Built_Record__c</members>
         <members>Case</members>
         <members>Contact</members>
         <members>Opportunity</members>
         <name>Workflow</name>
     </types>
     <types>
+        <members>Built_Record__c.Built_First_Alert</members>
+        <members>Built_Record__c.Built_Second_Alert</members>
         <members>Opportunity.Opportunity_Email_Acknowledgment</members>
         <name>WorkflowAlert</name>
     </types>
     <types>
+        <members>Built_Record__c.Built_Set_Count</members>
         <members>Case.ChangePriorityToHigh</members>
         <members>Opportunity.Opportunity_AcknowledgmentStatus_Update</members>
         <members>Opportunity.Opportunity_Acknowledgment_Date_Update</members>
@@ -10136,6 +10200,7 @@
         <name>WorkflowFlowAutomation</name>
     </types>
     <types>
+        <members>Built_Record__c.Built Amount Rule</members>
         <members>Opportunity.Opportunity Copy FMV to Amount</members>
         <members>Opportunity.Opportunity Email Acknowledgment</members>
         <name>WorkflowRule</name>
@@ -10349,6 +10414,7 @@
         <members>ServiceMgmtKnwlgArtclConfig</members>
         <members>ServiceProcess</members>
         <members>ServiceSetupAssistant</members>
+        <members>SetupCopilot</members>
         <members>Sharing</members>
         <members>Site</members>
         <members>SoFieldMapping</members>

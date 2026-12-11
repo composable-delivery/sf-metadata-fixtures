@@ -42,5 +42,5 @@
             <translation><!-- Match --></translation>
         </picklistValues>
     </fields>
-    <startsWith>Consonant</startsWith>
+    <startsWith>Vowel</startsWith>
 </CustomObjectTranslation>
