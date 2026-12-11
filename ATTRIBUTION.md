@@ -1,6 +1,6 @@
 # Attribution
 
-The metadata under `retrieved/` has three sources. All reached this repository the same way: a
+The metadata under `retrieved/` has four sources. All reached this repository the same way: a
 Metadata API retrieve of one scratch org.
 
 ## Salesforce org metadata
@@ -76,6 +76,18 @@ Components that come from these projects include the custom objects `Broker__c` 
 
 The static resource `leafletjs` is the [Leaflet](https://leafletjs.com) library as that sample
 project carries it. Leaflet is © Volodymyr Agafonkin and CloudMade, BSD-2-Clause.
+
+## Built components
+
+The directory `built/` was written by the program `fixture-components` and deployed to the org
+before the retrieve, so its components are in the retrieve as the org returned them. Each is
+named `Built_…`.
+
+- **Repository**: [composable-delivery/busbar-sf-types](https://github.com/composable-delivery/busbar-sf-types)
+- **Commit**: `45d7a1dc384911ffe97e49b6162de78398346f4f`
+- **Directory**: `fixture-components`
+- **Copyright**: © 2026 Muselab LLC
+- **Licence**: BSD-3-Clause, in `LICENSES/busbar-sf-types-LICENSE.txt`
 
 ## Adding a source
 
