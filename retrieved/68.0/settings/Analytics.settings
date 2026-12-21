@@ -82,6 +82,7 @@
     <enableTNAppAutoUpdate>false</enableTNAppAutoUpdate>
     <enableTableauAgenticTransforms>false</enableTableauAgenticTransforms>
     <enableTableauAssetThumbnail>false</enableTableauAssetThumbnail>
+    <enableTableauCommandCenter>false</enableTableauCommandCenter>
     <enableTableauHyperOutputConnector>false</enableTableauHyperOutputConnector>
     <enableTableauSdmAiOptimization>false</enableTableauSdmAiOptimization>
     <enableTableauSeamlessAuth>false</enableTableauSeamlessAuth>

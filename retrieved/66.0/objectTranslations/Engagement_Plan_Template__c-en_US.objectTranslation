@@ -67,7 +67,7 @@
             <section>Custom Links</section>
         </sections>
     </layouts>
-    <startsWith>Consonant</startsWith>
+    <startsWith>Vowel</startsWith>
     <webLinks>
         <label><!-- Manage_Template --></label>
         <name>Manage_Template</name>

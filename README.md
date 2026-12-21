@@ -3,13 +3,15 @@
 Salesforce metadata as an org returned it, for testing tools that read or write metadata.
 
 Every file under `retrieved/` came from a Metadata API retrieve of one scratch org. Nothing in
-it is written or edited by hand.
+it is written or edited by hand. The files under `built/` were written by a program and
+deployed to that org.
 
 ## Contents
 
 | Path | Holds |
 |---|---|
 | `retrieved/<version>/` | The unpackaged retrieve of the org at that API version, in Metadata API format, with the `package.xml` the retrieve returned |
+| `built/` | Components in Metadata API format that a program wrote from typed values and that are deployed to the org before each retrieve. The org's answer to each is under `retrieved/`, at the same path |
 | `org/scratch-def.json` | The scratch org definition the org was created from |
 | `org/manifest.xml` | The `package.xml` sent as the retrieve request at 68.0; each version sends the manifest generated from the org at that version |
 | `org/npsp-dependencies.yml` | The package versions of NPSP's managed dependencies installed in the org |
@@ -20,9 +22,9 @@ it is written or edited by hand.
 
 | API version | Files | Metadata folders | Metadata types |
 |---|---|---|---|
-| 66.0 | 7,673 | 73 | 292 |
-| 67.0 | 7,683 | 73 | 306 |
-| 68.0 | 7,717 | 74 | 337 |
+| 66.0 | 7,707 | 75 | 295 |
+| 67.0 | 7,721 | 75 | 309 |
+| 68.0 | 7,755 | 76 | 340 |
 
 A metadata type is counted by the root element of a file, so each settings type counts once.
 
@@ -36,15 +38,24 @@ A metadata type is counted by the root element of a file, so each settings type 
 3. Nine sample directories of
    [forcedotcom/source-deploy-retrieve](https://github.com/forcedotcom/source-deploy-retrieve)
    are deployed to it.
-4. A manifest is generated from the org at each API version and retrieved at that version.
+4. The directory `built` is deployed to it. The program `fixture-components` of
+   [busbar-sf-types](https://github.com/composable-delivery/busbar-sf-types) wrote it; its
+   components are named `Built_…` and exist to put in the retrieve what no other source holds,
+   such as a custom metadata value of each type and a joined report. Some refer to components
+   of NPSP, so it deploys after step 2.
+5. A manifest is generated from the org at each API version and retrieved at that version.
 
 `ATTRIBUTION.md` names each source, its commit and its licence.
 
 ## Building
 
 The workflow **Build fixtures** runs when started by hand, against the org whose login is the
-secret `SF_AUTH_URL` of the GitHub environment `scratch`. It does step 4 and opens a pull request
-with the retrieve. With its input `deploy` on, it does steps 2 and 3 first.
+secret `SF_AUTH_URL` of the GitHub environment `scratch`. It does steps 4 and 5 and opens a pull
+request with the retrieve. With its input `deploy` on, it does steps 2 and 3 first.
+
+A file under `built/` and the file at the same path under `retrieved/<version>/` are one
+component as it was sent and as the org returned it. The two differ wherever the org adds a
+default, reorders elements or writes a value another way.
 
 Turn `deploy` on once, for a new org. The sample `nestedFolders` shares a report folder with a
 user of another org: an org accepts it the first time, substituting the deploying user, and

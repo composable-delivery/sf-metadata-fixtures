@@ -1,7 +1,8 @@
 name: Build fixtures
 
-# Deploys the sources named in ATTRIBUTION.md to the scratch org of the `scratch` environment,
-# retrieves the org at each API version, and opens a pull request with the result.
+# Deploys the sources named in ATTRIBUTION.md and the directory `built` to the scratch org of
+# the `scratch` environment, retrieves the org at each API version, and opens a pull request
+# with the result.
 
 on:
   workflow_dispatch:
@@ -91,6 +92,9 @@ jobs:
             sf project deploy start --metadata-dir "$directory" --target-org fixtures --wait 60
             echo "::endgroup::"
           done < "$GITHUB_WORKSPACE/org/source-deploy-retrieve-samples.txt"
+
+      - name: Deploy the built components
+        run: sf project deploy start --metadata-dir built --target-org fixtures --wait 60
 
       - name: Retrieve the org at each API version
         run: |

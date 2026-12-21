@@ -1020,6 +1020,7 @@ MailingCity__c &amp; IF(ISBLANK(MailingCity__c), &quot;&quot;, &quot;, &quot;) &
         <searchFilterFields>Address_Type__c</searchFilterFields>
     </searchLayouts>
     <sharingModel>ControlledByParent</sharingModel>
+    <startsWith>Vowel</startsWith>
     <visibility>Public</visibility>
     <webLinks>
         <fullName>Verify_Address</fullName>

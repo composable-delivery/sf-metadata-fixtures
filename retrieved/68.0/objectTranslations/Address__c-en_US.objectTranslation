@@ -544,7 +544,7 @@
         <label><!-- Update Address --></label>
         <name>Update_Address</name>
     </quickActions>
-    <startsWith>Consonant</startsWith>
+    <startsWith>Vowel</startsWith>
     <webLinks>
         <label><!-- Verify_Address --></label>
         <name>Verify_Address</name>
